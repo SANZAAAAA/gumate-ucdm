@@ -1,5 +1,5 @@
 // Cache only this demo's own static resources. No uploads, requests or account data are written here.
-const id='gumate-3c25d60ae042';
+const id='gumate-64e4e909a6df';
 const known=['./','./index.html','./manifest.webmanifest','./apple-touch-icon.png','./icon-192.png','./icon-512.png'];
 const local=p=>new URL(p,self.registration.scope).href;
 const allowed=known.map(local);

@@ -791,6 +791,89 @@ body.withDock:not(.capture):not(.film) .itemBottom:has(.primary:enabled) {
 #app .cRail button{font-size:14px}
 #app .cRail .cAll{font-size:14px}
 
+/* One request, two people. The letters on the map follow the ballot order. */
+.mWanted,.mOptions,.mBallot,.mDialogBody,.mQuick,.mChips,.mCompare{display:grid;gap:9px;min-width:0}
+.mWanted{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;border-block:1px solid var(--line);padding:13px 0}
+.mWanted>div{display:grid;gap:6px;align-self:stretch;text-align:center;grid-template-rows:auto 72px 1fr}
+.mWanted>div>div{display:flex;justify-content:center;align-items:center}
+.mWanted .i{width:55%;max-width:78px;height:70px;background:#f0f3fe;border-radius:12px;overflow:hidden}
+.mWanted .i+.i{margin-left:-10%;border:2px solid white}
+.mWanted .i img{object-fit:contain;max-width:100%;max-height:68px}
+.mWanted small,.mCompare small,.mOption small,.mProposed small,.mChatLink small{color:var(--dim);font-size:13px;line-height:1.32;font-weight:500}
+.mWanted strong{font-size:15px;line-height:1.25;overflow-wrap:anywhere}
+.mWanted>.icon{color:var(--action);margin-top:-20px}
+.mRadar{height:82px;display:grid;place-items:center;position:relative;flex-shrink:0}
+.mRadar span,.mRadar i{border-radius:50%;background:var(--soft);width:54px;height:54px;display:grid;place-items:center;color:var(--action)}
+.mRadar span{position:relative}.mRadar span .icon{width:25px;height:25px}
+.mRadar i{position:absolute;background:none;border:1.5px solid #8093de;animation:mWave 2.8s ease-out infinite}
+.mRadar i+i{animation-delay:-1.4s}
+@keyframes mWave{0%{transform:scale(.88);opacity:.9}100%{transform:scale(1.72);opacity:0}}
+@media(prefers-reduced-motion:reduce){.mRadar i{animation:none;transform:scale(1.28);opacity:.55}}
+.mMail,.mChatLink,.mOption,.mSpot,.mOther,.mProposed>div:not(.mMap),.mLimit{display:flex;gap:11px;align-items:center;min-width:0}
+.mMail{align-items:flex-start;font-size:15px;background:var(--soft);padding:14px;border-radius:12px;line-height:1.4}
+.mMail .icon,.mSpot .icon,.mOption .icon,.mChatLink .icon,.mProposed .icon,.mLocation .icon{color:var(--action);margin:0!important;flex:none}
+.mMail .icon{margin-top:2px!important}
+.mMail small{display:block;font-size:13px;color:var(--dim);margin-top:4px}
+.mOption,.mChatLink{padding:13px 12px;text-align:left;line-height:1.3;color:var(--ink);width:100%;background:white}
+.mOption>span,.mChatLink>span,.mSpot span{display:grid;flex:1;min-width:0;gap:3px;overflow-wrap:anywhere}
+.mOption .icon:first-child{padding:8px;width:38px;height:38px;background:var(--soft);border-radius:11px}
+.mOption:first-child .icon:first-child{background:var(--mint);color:var(--ok)}
+.mOption strong{font-size:17px}
+.mOption:hover,.mChip:hover,.mVote:hover{border-color:var(--action)}
+.mChatLink{background:var(--soft);border:1px solid #dbe2fb;font-size:15px;padding:10px 12px}
+.mChatLink small{display:block;font-size:13px}.mChatLink .icon:last-child,.mOption .icon:last-child{width:16px}
+.mGuard{display:flex;gap:8px;align-items:center;justify-content:center}
+.mGuard .link{margin:0;flex:1;line-height:1.3;font-size:14px}
+.mProposed{padding:4px 15px;background:white;border-radius:13px;border:1px solid var(--line);display:grid}
+.mProposed>div:not(.mMap){padding:14px 0;font-size:17px}
+.mProposed>div+div{border-top:1px solid var(--line)}.mProposed .mMap{margin-bottom:10px}
+.mOther{font-size:14px;justify-content:space-between;padding:10px 12px;background:var(--soft);border-radius:10px}
+.mOther b{white-space:nowrap}
+.mCompare,.mChips{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mCompare>div{display:grid;align-content:start;gap:5px;padding:10px;background:#eff3ff;border-radius:11px;overflow-wrap:anywhere}
+.mCompare>div+div{background:#fff0df}
+.mCompare small{display:flex;gap:6px;align-items:center;font-weight:bold}
+.mCompare small b,.mIndex{width:23px;height:23px;display:inline-grid;place-items:center;font-size:13px;color:white;background:var(--action);border-radius:50%;flex:none}
+.mCompare>div+div small b,.mIndex.mI1{background:var(--hot)}
+.mIndex:not(.mI1,.mI0){background:var(--ok)}
+.mCompare strong{font-size:15px;line-height:1.25}
+.mMap{padding-top:5px}
+.mLocation summary,.mMissed summary{cursor:pointer;line-height:1.4;padding:6px 0;color:var(--action);font-size:14px;font-weight:bold}
+.mLocation summary .icon{margin-right:7px!important;width:16px}
+.mLocation .scene svg{display:block;max-height:210px}
+.mChips .mChip,.mVote{width:100%;text-align:left;display:flex;align-items:center;justify-content:flex-start;gap:7px;min-height:47px;font-size:15px;line-height:1.23;padding:9px 10px}
+.mChips .mChip{font-size:14px;min-height:50px}
+.mChip span,.mVote span:not(.dot),.mMissed div span{flex:1;overflow-wrap:anywhere;min-width:0}
+.mChip .icon{width:16px;margin:0!important}
+.mBallot{gap:6px}
+.mVote,.mMissed>div{gap:11px}.mVote .dot{width:19px;height:19px;border-radius:6px}.mVote.mBoth .dot{border-radius:50%}
+.mVote small,.mMissed small{font-size:13px;color:var(--ok);font-weight:bold;white-space:nowrap}
+.mMissed>div{display:flex;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+.mMissed small{color:var(--dim)}
+.mMissed .mIndex{background:#e7ebf4;color:var(--dim)}
+#app:is([data-step="39"],[data-step="40"]) main{gap:10px}
+#app:is([data-step="39"],[data-step="40"],[data-step="11"],[data-step="30"]) h1{font-size:26px;line-height:1.17;overflow-wrap:anywhere}
+#app:is([data-step="39"],[data-step="40"]) .sub{font-size:15px}
+#app:is([data-step="39"],[data-step="40"]) .kicker{font-size:13px;margin-bottom:5px}
+#app:is([data-step="39"],[data-step="40"]) footer{gap:3px;padding-top:3px}
+dialog.lightbox.sceneMenu.mDialog{background:var(--paper);max-height:min(83dvh,730px);overflow:auto;overscroll-behavior:contain}
+.mDialog .dialogHead{padding-bottom:10px}.mDialog .dialogHead h2{font-size:21px}
+.mDialog .mDialogBody{text-align:left;gap:10px}
+.mDialog .mDialogBody p{margin:0;line-height:1.4;color:var(--dim);text-align:left}
+.mDialog .mLimit{gap:6px;font-size:14px;font-weight:bold;color:var(--action)!important}
+.mDialog .mBubbleList{display:grid;gap:7px;max-height:28dvh;overflow-y:auto;scrollbar-width:thin;padding:3px 1px}
+.mBubbleList>div{justify-self:start;display:grid;gap:3px;max-width:90%}.mBubbleList>.mSelf{justify-self:end}
+.mDialog .mBubbleList small{font-size:12px;line-height:1.2;color:var(--dim);background:none;padding:0}
+.mDialog .mSelf small{text-align:right}
+.mDialog .mBubbleList>div>p{font-size:14px;line-height:1.32;background:#e7edf8;color:var(--ink);border-radius:3px 11px 11px;padding:8px 10px}
+.mDialog .mBubbleList>.mSelf>p{color:white;background:var(--action);border-radius:11px 3px 11px 11px}
+.mDialog .mEmpty{font-size:14px;text-align:center!important;padding:12px 0;background:#f2f4fb;border-radius:9px}
+.mDialog .mChip{font-size:14px;text-align:left;color:var(--action);padding:10px 12px;min-height:42px;line-height:1.36}
+.mDialog .mQuick{gap:6px}.mDialog .mDialogBody .link{margin-top:0}
+@media(max-width:355px){.mChips .mChip{font-size:13px;padding:8px;gap:4px}.mVote{font-size:14px}.mWanted strong{font-size:14px}.mOption{padding-inline:8px}.mOption strong{font-size:16px}}
+
+.mProposed .mMap .scene svg{max-height:177px}.mWaitingNote{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--dim)}
+
 </style><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"></head>
 <body><div id="outer"><nav><button type="button" id="demo" aria-haspopup="dialog">Demo</button><button id="lang">中文</button><button id="reset">Restart</button></nav><div id="app" aria-label="GuMate"></div></div>
 <script>
@@ -874,10 +957,11 @@ function newRequest(pair,status='sent',incoming=false){
  return {...pair,id:++s.seq,status,incoming,place:null,time:'',checked:false,handed:false,arrived:false,group:false};
 }
 function resetState(){
+ for(const r of s?.requests||[])if(r.plan)clearPlan(r);
  navReset();
  s?.boards?.forEach(forgetBoard);$('.clubToast')?.remove();
  Object.values(s?.extra||{}).forEach(discardPhoto);discardPhoto(view?.good);
- s={camp:'',series:'',seriesData:{},ownSeries:'',draftCamp:'',draftSeries:'any',lists:{},requests:[],seq:0,extra:{},extraSeq:0,groups:new Set(),boards:new Map(),saved:new Map()};
+ s={camp:'',series:'',blocked:new Set(),looking:new Set(),seriesData:{},ownSeries:'',draftCamp:'',draftSeries:'any',lists:{},requests:[],seq:0,extra:{},extraSeq:0,groups:new Set(),boards:new Map(),saved:new Map()};
  // Independent fictional examples let a participant explore both sides of the inbox.
  const mina=newRequest({camp:'east',series:'orbit',give:'bookmark',get:'lunaCard',person:'Mina'},'incoming',true);
  const kai=newRequest({camp:'east',series:'sky',give:'jetcard',get:'skyPin',person:'Kai'},'booked');
@@ -906,8 +990,9 @@ function customRecap(r){
  return (withPhoto(r.give)||withPhoto(r.get)||s.extra[r.give]||s.extra[r.get])?'<div class="trade miniSwap">'+miniItem(r.give)+ico('right')+miniItem(r.get)+'</div>':''
 }
 function miniItem(id){return '<span class="miniItem">'+(s.extra[id]||withPhoto(id)?imageFor(id):'')+'<span>'+itemName(id)+'</span></span>'}
-function matches(){return pairedDemo()}
+function matches(){return pairedDemo().filter(x=>!s.blocked.has(x.person))}
 function touch(r,status){
+ if(status==='cancelled'||status==='declined'){clearPlan(r);walks.delete(r.id)}
  r.status=status;
  s.requests=[r,...s.requests.filter(x=>x.id!==r.id)];
  view.current=r.id;
@@ -976,9 +1061,10 @@ function intro(){
  (changing?'<p class="small">'+t('Each campus and series keeps its own lists. You can still open every request.','各校园和作品的清单分别保留。所有请求都可以在请求列表中找回。')+'</p>':'<p class="small">'+t('Campus is self-selected. GuMate does not verify student identities.','校园信息由本人选择。谷友集不核实学生身份。')+'</p>')+
  foot(btn('start',changing?t('Save preferences','保存设置'):t('Continue','继续'),'primary',!s.draftCamp),(changing||s.camp)?'':btn('example',t('Try the figure and card demo','体验手办换交通卡'),'link quick'));
 }
+function needsMyReply(r){return r.status==='incoming'||r.status==='accepted'&&r.plan?.turn===0}
 function home(){
  const l=list(),ready=l.offer.length&&l.wish.length;
- const incoming=s.requests.filter(x=>x.status==='incoming').length;
+ const incoming=s.requests.filter(needsMyReply).length;
  const last=s.requests.find(x=>x.status==='done');
  const hero=s.series!=='sky'&&s.series!=='orbit'?'<div class="homeArt" aria-label="'+t('A figure for a transit card','手办换交通卡')+'">'+['pink','arcaea','miku'].map(id=>photoButton(id)).join('')+'</div>':s.series!=='sky'?`<img class="feat" style="object-position:50% 53%" src="${img.desk}" alt="${t('Two identical Pip badges','两枚相同的 Pip 徽章')}">`:`<div class="matchstage">${imageFor('jet')}${imageFor('skycard')}</div>`;
  return heading(t('Hello, Lin','你好，Lin'),ctx())+hero+
@@ -992,7 +1078,7 @@ function shelf(){
  return heading(t('My collection','我的收藏'),ctx())+(note?hint('',note,'good'):'')+
  '<div class="pairEdit">'+tile('offer')+tile('wish')+'</div>'+
  (done.length?btn('shelflast',ico('check')+t('My trades','我的交换记录')+' · '+done.map(r=>itemName(r.get)).join(t(', ','、')),'tinyBtn'):hint(t('Before you match','匹配前'),ready?t('You trade one item at a time. Check both lists or edit them before sending a request.','每次交换一件。发送请求前，可以核对并修改两份清单。'):t('Add at least one item to each list. Only a spare goes up for trade.','两份清单各添加至少一件物品。只需登记愿意换出的那一件。'))) +
- (s.saved.size?btn('savedSearches',ico('bell')+t('Saved searches','已保存的搜索')+' ('+s.saved.size+')','tinyBtn'):'')+foot(btn('matches',t('Find campus matches','查找同校匹配'),'primary',!ready),btn('prefs',t('Change campus or series','修改校园或作品'),'link'));
+ (s.saved.size?btn('savedSearches',ico('bell')+t('Saved searches','已保存的搜索')+' ('+s.saved.size+')','tinyBtn'):'')+foot(btn('matches',s.looking.has(watchKey())?t('Check pending match','查看等待中的匹配'):t('Find campus matches','查找同校匹配'),'primary',!ready),btn('prefs',t('Change campus or series','修改校园或作品'),'link'));
 }
 function category(k){return k==='offer'?'wish':'offer'}
 function catalogue(){
@@ -1136,34 +1222,446 @@ function placeRow(k,on){
  const p=typeof k==='string'?{id:k}:k;
  return btn('venue-'+p.id,ico('pin')+`<span class="copy"><strong>${placeName(p)}</strong><small>${noteFor(p)}</small></span><span class="dot" aria-hidden="true">${on?'✓':''}</span>`,'row choice',false,'aria-pressed="'+on+'"');
 }
-function meetup(r){
- let p=view.place;
- const choices=p&&!['library','center'].includes(p.id)?[p,'library']:['library','center'];
- return heading(r.place?t('Change meetup','修改预约'):t('Plan a meetup','约定见面'),r.place?t('Your original booking stays until you save a change.','确认更改前保留原预约。'):t(r.person+' accepted. Choose a public spot and a time.',r.person+' 已接受交换。请选择公开地点和时间。'))+
- customRecap(r)+`<fieldset><legend>${names()[r.camp]}</legend><div class="meet">${choices.map(k=>placeRow(k,p?.id===(typeof k==='string'?k:k.id))).join('')}${btn('places',ico('map')+t('Map or custom place','地图选点或自定义地点'),'secondary tinyBtn')}</div></fieldset>`+
- opts(t('Campus time','校园时间'),'when','noon','pm','sat')+
- hint('',t('Pick a busy spot. Keep private addresses off the map.','请选人多的公共场所，勿输入私人住址。'),'warn')+
- foot(btn('book',r.place?t('Update meetup','确认改约'):t('Propose meetup','提出预约'),'primary',!(view.place&&s.when)),r.place?btn('receipt',t('Keep original plan','保留原预约'),'link'):cancelBtn())
+/* A match, consent to swap, and agreement on a public meeting point are distinct.
+   All turns belong to the current request. Only this demo switches phones locally. */
+function mailNotice(agree=false){
+ return '<div class="mMail">'+ico('mail')+'<div><strong>'+
+  (agree?t('We’ll let you know by email or SMS when they accept.','对方同意后将通过邮件或短信通知你。'):
+  t('We’ll notify you by email or SMS when you have a match.','匹配成功后将通过邮件或短信通知你。'))+
+  '</strong><small>'+t('Demo only. This app doesn’t send messages.','本地演示，不会实际发送消息。')+'</small></div></div>';
 }
+function matchingScreen(){
+ const l=list();
+ return '<div class="mRadar" aria-hidden="true"><i></i><i></i><span>'+ico('search')+'</span></div>'+
+  heading(t('Looking for a match','正在寻找同好'),t('You can leave this screen and check your lists later.','不用一直等在这里，稍后可以从「清单」查看进展。'),t('Pending','Pending · 等待匹配'))+
+  '<div class="mWanted">'+[l.offer,l.wish].map((ids,i)=>'<div><small>'+t(i?'I want':'I have',i?'我想要':'我有')+'</small><div>'+ids.slice(0,2).map(x=>imageFor(x)).join('')+'</div><strong>'+itemName(ids[0])+(ids.length>1?' +'+(ids.length-1):'')+'</strong></div>').join(ico('swap'))+'</div>'+
+  mailNotice()+foot(btn('revealMatch',t('Check for matches','查看匹配结果')),btn('shelf',t('Back to my lists','返回我的清单'),'link'));
+}
+function waitForExchange(r){
+ return heading(t('Waiting for '+r.person,'等待 '+r.person+' 同意'),t('Agree to the exchange first. Then choose where to meet.','双方同意交换后，才能商量见面地点。'),t('Pending · Request sent','Pending · 请求已发出'))+
+  summary(r)+mailNotice(true)+
+  foot(btn('peer',ico('swap')+t('Demo as '+r.person,'切到 '+r.person+' 的手机')),btn('inbox',t('All requests','查看全部请求'),'secondary'),cancelBtn());
+}
+function planFresh(){
+ return {stage:'choice',turn:0,when:'',spots:[null,null],backups:[[],[]],votes:[null,null],picks:[[],[]],winner:null,messages:[],chatUntil:0};
+}
+const meetPerson=(r,i)=>i?r.person:'Lin';
+const meetSide=()=>step===40?1:0;
+const meetStamp=r=>r?.meetStamp||0;
+const meetKey=spot=>point(spot).join(',');
+const meetSame=(a,b)=>!!(a&&b&&meetKey(a)===meetKey(b));
+const meetingPhases=['extras','ballot','result','final'];
+const meetActive=r=>r&&r.status==='accepted'&&r.plan;
+function meetingTitle(r){
+ const p=r.plan;
+ if(!p)return t('Choose a spot','待选址');
+ if(p.stage==='delegate')return t('Awaiting place','待对方选址');
+ if(p.stage==='proposal'||p.stage==='final')return p.turn?t('Pending · Place','待对方确认地点'):t('Review place','待我确认地点');
+ if(p.stage==='extras')return p.turn?t('Awaiting places','待对方补充'):t('Add places','补充备选');
+ if(p.stage==='ballot')return p.turn?t('Awaiting vote','待对方投票'):t('Vote on places','待我投票');
+ if(p.stage==='result')return mutualSpots(p).length?t('Choose together','选择共同地点'):t('No overlap','需重新选址');
+ return t('Choose a spot','待选址');
+}
+function clearPlan(r){
+ if(!r)return;
+ if(r.plan){
+   if(r.plan.timer)clearTimeout(r.plan.timer);
+   r.plan.messages.length=0;
+   delete r.plan;
+ }
+ r.meetStamp=meetStamp(r)+1;
+ plans.delete(r.id);
+}
+function beginMeeting(r){
+ clearPlan(r);
+ r.plan=planFresh();
+ touch(r,'accepted');go(39);
+}
+function openPlan(r,side=0,mode='own'){
+ const d=plans.get(r.id);
+ const saved=d&&d.actor===side&&d.mode===mode&&d.stamp===meetStamp(r)?d:null;
+ view.formSide=side;view.formMode=mode;
+ view.place=saved?.place?{...saved.place}:mode==='edit'&&r.place?{...r.place}:null;
+ s.when=mode==='counter'?r.plan.when:saved?.when||(mode==='edit'?r.time:'');
+ go(12);
+}
+function movePlan(r,stage,turn=0){
+ r.plan.stage=stage;r.plan.turn=turn;
+ r.meetStamp=meetStamp(r)+1;plans.delete(r.id);
+ touch(r,'accepted');go(39);
+}
+function finishPlan(r,spot,time){
+ if(!spot||!time)return;
+ const publicSpot={...spot};
+ if(publicSpot.owner===1)delete publicSpot.label;
+ delete publicSpot.owner;
+ clearPlan(r);walks.delete(r.id);
+ r.place=publicSpot;r.time=time;r.checked=r.handed=r.arrived=false;
+ touch(r,'booked');go(13);
+}
+function sameTime(r){
+ const d=r.plan;return d?.when?names()[d.when]:'';
+}
+function labelSpot(spot,side=0){
+ if(!spot)return '';
+ if(spot.id!=='custom')return placeName(spot);
+ if(spot.label&&spot.owner===side)return esc(spot.label);
+ return t('Map pin ','地图标记 ')+String.fromCharCode(65+Math.min(4,Math.floor(spot.x/69)))+(1+Math.min(3,Math.floor(spot.y/56)));
+}
+function spotCard(spot,side,compact=false){
+ return '<div class="mSpot">'+ico('pin')+'<span><b>'+labelSpot(spot,side)+'</b>'+
+ (compact?'':'<small>'+noteFor(spot)+'</small>')+'</span></div>';
+}
+function locateSpots(spots){
+ if(!spots.length)return '';
+ const dots=spots.map((x,i)=>{
+  const [a,b]=point(x);
+  const h=Math.max(12,Math.min(212,b)),w=Math.max(12,Math.min(332,a));
+  return '<g transform="translate('+w+' '+h+')"><circle r="10.7" stroke="white" stroke-width="2" fill="'+(i===0?'#283b92':i===1?'#a3411d':'#126553')+'"/><text text-anchor="middle" y="4" fill="white" font-weight="bold" font-size="12">'+String.fromCharCode(65+i)+'</text></g>';
+ }).join('');
+ return '<div class="mMap">'+map(null,'show').replace(/<text class="map-label".*?<\/text>/,'').replace('</svg>',dots+'</svg>')+'</div>';
+}
+function spotCompare(r,side){
+ const p=r.plan;
+ return '<div class="mCompare">'+p.spots.map((spot,i)=>'<div><small><b>'+String.fromCharCode(65+i)+'</b>'+meetPerson(r,i)+'</small><strong>'+labelSpot(spot,side)+'</strong></div>').join('')+'</div>'+
+ '<details class="mLocation"'+(p.spots.some(x=>x.id==='custom')?' open':'')+'><summary>'+ico('map')+t('Compare on the map','在地图上对比')+'</summary>'+locateSpots(p.spots)+'</details>';
+}
+function oneProposal(r,p,side){
+ const place=p.stage==='final'?p.winner:p.spots[p.by];
+ return '<div class="mProposed">'+spotCard(place,side)+'<div>'+ico('clock')+'<b>'+sameTime(r)+'</b></div>'+
+ '<div class="mMap">'+map(place,'show')+'</div>'+'</div>';
+}
+function optionButton(action,icon,main,sub){
+ return btn(action,ico(icon)+'<span><strong>'+main+'</strong><small>'+sub+'</small></span>'+ico('right'),'mOption');
+}
+function meetGuard(r){
+ return '<div class="mGuard">'+(r.place?btn('mt-keep',t('Keep original meetup','保留原预约'),'link'):'')+
+ (r.plan?.stage==='choice'&&!r.place?cancelBtn():btn('mt-stop',t('End exchange or block','结束交换或屏蔽'),'link danger'))+'</div>';
+}
+function chooseMeeting(r,p){
+ const again=p.stage==='returned',later=p.stage==='later';
+ const title=again?t('Both passed the choice','双方都想让对方选'):later?t('Try another time','换个时间试试'):t('Who picks the place?','由谁选址？');
+ const sub=again?t('Take the lead or end the request. Neither person has agreed to a place.','可以由你先提议，也可以结束交换。尚未约定地点。'):
+  later?t('That time didn’t work. Propose another public meetup.','刚才的时间不合适，请另提一个公开地点和时间。'):
+  t('You and '+r.person+' agreed to trade. Choose a public spot together.','你和 '+r.person+' 都同意交换了，接下来商量公开见面地点。');
+ return heading(title,sub,t('Exchange accepted','已同意交换'))+customRecap(r)+
+ '<div class="mOptions">'+
+  optionButton('mt-self','pin',t('I’ll pick a place','我来选址'),t('Send a place and time for approval.','先提地点和时间，等对方同意。'))+
+  (again?'':optionButton('mt-ask','people',t('Let '+r.person+' choose','让 '+r.person+' 选址'),t('Review their suggestion before agreeing.','收到提议后，再由你确认。')))+'</div>'+
+  hint('',t('Two different choices? Each person adds two options, then you vote.','如果双方各选了不同地点，每人再补充两个备选，然后一起投票。'))+foot(meetGuard(r));
+}
+function pendingMeeting(r,p){
+ const kind=p.stage;
+ const title=kind==='delegate'?t('Waiting for a place','等待对方选址'):kind==='extras'?t('Waiting for two more spots','等待补充备选'):kind==='ballot'?t('Waiting for a vote','等待对方投票'):t('Waiting for '+r.person,'等待 '+r.person+' 确认');
+ const desc=kind==='delegate'?t(r.person+' can suggest a place and time. You’ll have the final say.',r.person+' 可以提议地点和时间，收到后再由你确认。'):
+ kind==='extras'?t('You added two alternatives. '+r.person+' can now add two.','你已补充两个备选，接下来由 '+r.person+' 再选两个。'):
+ kind==='ballot'?t('Your choices stay hidden until both votes are in.','你已提交。双方投票后才显示共同可去的地点。'):
+ t('The proposal is pending. Directions unlock after you both agree.','提议已送达。双方都同意后才会开启导航。');
+ const cta=t('Demo as '+r.person,'切到 '+r.person+' 的手机');
+ return heading(title,desc,t('Pending','Pending · 待回复'))+
+ (['final','proposal'].includes(kind)?oneProposal(r,p,0):kind==='delegate'?customRecap(r):spotCompare(r,0))+
+ (r.place?hint(t('Original meetup','原预约仍保留'),placeName(r.place)+' · '+names()[r.time],'warn'):'')+
+ (['proposal','final','delegate'].includes(kind)?'<p class="mWaitingNote">'+ico('mail')+t('We’ll notify you by email or SMS when they reply.','收到回复后将通过邮件或短信通知你。')+'</p>':'')+chatLink(r,0)+
+ foot(btn('mt-peer',ico('swap')+cta),btn('inbox',t('View all requests','查看全部请求'),'secondary'),meetGuard(r));
+}
+function proposalReview(r,p,side){
+ const final=p.stage==='final',who=meetPerson(r,1-side);
+ return heading(t('Does this work for you?','这个地点和时间可以吗？'),final?t('You both voted for this place. Confirm to finish.','双方都投了「可去」。确认后即可预约。'):
+ t(who+' picked this public spot. You can agree or suggest another.',who+' 提议在这里见面。你可以同意，也可以自己选址。'),
+ t(who+'’s proposal',who+' 的提议'))+oneProposal(r,p,side)+
+ chatLink(r,side)+foot(btn('mt-confirm',ico('check')+t('Agree to this meetup','同意地点和时间')),
+ final?btn('mt-restart',t('Start over with new places','重新选址'),'secondary'):btn('mt-counter',t('I’ll pick a place too','我也想选址'),'secondary'),
+ btn('mt-later',t('That time doesn’t work','这个时间不合适'),'link'),meetGuard(r));
+}
+function meetPage(r,side){
+ const p=r.plan;
+ if(!p)return '';
+ if(p.turn!==side)return pendingMeeting(r,p);
+ if(p.stage==='choice'||p.stage==='returned'||p.stage==='later')return chooseMeeting(r,p);
+ if(p.stage==='delegate')return heading(t('Your turn to choose','轮到你选址'),t('Lin asked you to suggest a public place and time.','Lin 想请你提议一个公开地点和时间。'),t('Exchange accepted','已同意交换'))+
+  summary({...r,give:r.get,get:r.give,person:'Lin'})+
+  optionButton('mt-self','pin',t('I’ll choose','我来选址'),t('Lin will review your proposal.','等 Lin 确认你的提议。'))+
+  optionButton('mt-pass','people',t('Let Lin choose','让 Lin 选址'),t('No place will be confirmed yet.','这一步不会自动确认地点。'))+foot(meetGuard(r));
+ if(p.stage==='proposal'||p.stage==='final')return proposalReview(r,p,side);
+ if(p.stage==='extras')return extraScreen(r,p,side);
+ if(p.stage==='ballot')return ballotScreen(r,p,side);
+ return ballotResult(r,p);
+}
+
+function meetup(r){
+ const p=view.place,counter=view.formMode==='counter',edit=view.formMode==='edit',side=view.formSide;
+ const other=meetPerson(r,1-side),proposed=counter?r.plan.spots[1-side]:null;
+ const order=['library','center','cafe','hall','quad','store'].filter(id=>!counter||!meetSame({id},proposed));
+ const choices=(p&&!order.slice(0,2).includes(p.id))?[p,order[0]]:order.slice(0,2);
+ const duplicate=counter&&meetSame(p,proposed);
+ return heading(edit?t('Change meetup','修改预约'):counter?t('Suggest another place','提议另一个地点'):t('Choose a meeting point','选择见面地点'),
+  edit?t('Your original plan stays until you both agree on a change.','双方同意改约前，仍保留原预约。'):
+  counter?t('The time stays the same for this vote.','这次投票只比较地点，时间保持不变。'):
+  t('Pick a public place and a time for '+other+' to review.','选一个公共地点和时间，等 '+other+' 确认。'),names()[r.camp])+
+ (counter?'<div class="mOther"><span>'+other+' · '+labelSpot(proposed,side)+'</span><b>'+sameTime(r)+'</b></div>':'')+
+ '<fieldset><legend>'+t('Meeting point','见面地点')+'</legend><div class="meet">'+choices.map(k=>placeRow(k,p?.id===(typeof k==='string'?k:k.id))).join('')+
+  btn('places',ico('map')+t('Map or custom place','地图选点或自定义地点'),'secondary tinyBtn')+'</div></fieldset>'+
+ (counter?'':opts(t('Campus time','校园时间'),'when','noon','pm','sat'))+
+ (duplicate?hint('',t('That pin is already proposed. Choose a different spot.','这是对方提议的地点，请选另一个地点。'),'warn'):
+ '<p class="brief">'+t('Use public places. Custom notes are private. Only your pin is shared.','只选公开地点。自填备注仅自己可见，对方只看地图标记。')+'</p>')+
+ foot(btn('book',counter?t('Compare our choices','对比双方选址'):edit?t('Propose change','提出改约'):t('Propose meetup','提出预约'),'primary',!(p&&s.when)||duplicate),
+ edit?btn('receipt',t('Keep original plan','保留原预约'),'link'):btn('goBack',t('Go back','返回上一步'),'link'));
+}
+function submitMeeting(r){
+ if(step!==12||!r||!view.place||!s.when||!['noon','pm','sat'].includes(s.when))return;
+ const side=view.formSide,mode=view.formMode;
+ const spot={...view.place,owner:side};
+ if(mode==='edit'){
+  if(r.status!=='booked'||r.handed)return;
+  r.plan=planFresh();
+ }else if(!meetActive(r)||r.plan.turn!==side)return;
+ const p=r.plan;
+ if(mode==='counter'){
+  if(p.stage!=='proposal'||meetSame(p.spots[1-side],spot))return;
+  p.spots[side]=spot;p.chatUntil=Date.now()+600000;
+  startChatClock(r,p);
+  movePlan(r,'extras');return;
+ }
+ p.when=s.when;p.by=side;p.spots[side]=spot;
+ movePlan(r,'proposal',1-side);
+}
+function allCandidates(p){
+ const all=p.spots.concat(...p.backups),seen=new Set();
+ return all.filter(x=>x&&!seen.has(meetKey(x))&&seen.add(meetKey(x)));
+}
+function mutualSpots(p){
+ return allCandidates(p).filter(spot=>p.votes.every(v=>v?.includes(meetKey(spot))));
+}
+function indexTag(i){return '<b class="mIndex mI'+i+'">'+String.fromCharCode(i+65)+'</b>'}
+function choiceChip(id,selected,disabled=false,icon='pin'){
+ return btn('mt-extra-'+id,(selected?ico('check'):ico(icon))+'<span>'+names()[id]+'</span>','mChip',disabled,'aria-pressed="'+selected+'"');
+}
+function extraScreen(r,p,side){
+ const mine=p.backups[side],all=Object.keys(venues).filter(k=>!p.spots.some(y=>meetSame({id:k},y)));
+ const marks=mine.filter(x=>x.id==='custom');
+ return heading(t('Two different places','双方选址不同'),t('Add two other spots each, then vote on where you can meet.','每人再选两个备选地点，之后投票选出双方都能去的地方。'),sameTime(r))+
+  spotCompare(r,side)+chatLink(r,side)+
+  '<fieldset><legend>'+t('Your alternatives','你的备选地点')+'　'+mine.length+' / 2</legend><div class="mChips">'+all.map(id=>{
+   const on=mine.some(x=>x.id===id);return choiceChip(id,on,!on&&mine.length>=2);
+  }).join('')+'</div></fieldset>'+
+  (marks.length?'<div class="mChips">'+marks.map(x=>btn('mt-rmpin-'+mine.indexOf(x),ico('close')+labelSpot(x,side),'mChip',false,'aria-pressed="true"')).join('')+'</div>':'')+
+  (mine.length<2?btn('mt-pin',ico('map')+t('Add a map pin','在地图上补充地点'),'secondary tinyBtn'):'')+
+  foot(btn('mt-add',t('Submit two alternatives','提交两个备选'),'primary',mine.length!==2),meetGuard(r));
+}
+function voteMap(p){
+ const all=allCandidates(p);
+ return '<details class="mLocation"'+(all.some(k=>k.id==='custom')?' open':'')+'><summary>'+ico('map')+t('See all locations','查看全部地点')+'</summary>'+locateSpots(all)+'</details>';
+}
+function ballotScreen(r,p,side){
+ const chosen=p.picks[side],all=allCandidates(p);
+ return heading(t('Where can you meet?','哪些地点你可以去？'),t('Choose all that work. Votes stay private until both submit.','可多选。双方提交前，互相看不到选票。'),sameTime(r))+
+  voteMap(p)+
+  '<div class="mBallot">'+all.map((spot,i)=>{
+    const checked=chosen.includes(meetKey(spot));
+    return btn('mt-select-'+i,indexTag(i)+'<span>'+labelSpot(spot,side)+'</span><span class="dot">'+(checked?'✓':'')+'</span>','mVote',false,'role="checkbox" aria-checked="'+checked+'"');
+  }).join('')+'</div>'+chatLink(r,side)+
+  foot(btn('mt-vote',t('Submit vote','提交投票')+(chosen.length?' · '+chosen.length:''),'primary',!chosen.length),
+  btn('mt-none',t('None of these work','这些地点都不合适'),'link'),meetGuard(r));
+}
+function ballotResult(r,p){
+ const all=allCandidates(p),both=mutualSpots(p),available=both.length>0;
+ const others=all.filter(x=>!both.includes(x));
+ return heading(available?t('Places you both chose','双方都可以去的地点'):t('No place in common','没有共同可去的地点'),
+  available?t('Select one shared choice for '+r.person+' to confirm.','从共同选项中挑一个，请 '+r.person+' 最后确认。'):
+  t('Nothing was booked. Try new places or end the exchange.','本轮没有预约成功。可以重新选址，也可以结束交换。'),t('Vote results','投票结果')+' · '+sameTime(r))+
+ (available?'<div class="mBallot">'+both.map(spot=>{
+  const on=meetSame(p.winner,spot),n=all.indexOf(spot);
+  return btn('mt-pick-'+n,indexTag(n)+'<span>'+labelSpot(spot,0)+'</span><small>2 / 2</small><span class="dot">'+(on?'✓':'')+'</span>','mVote mBoth',false,'aria-pressed="'+on+'"');
+ }).join('')+'</div>':'')+
+ (others.length?'<details class="mMissed"'+(available?'':' open')+'><summary>'+t('Other places','未达成一致')+' · '+others.length+'</summary>'+
+ others.map(spot=>'<div>'+indexTag(all.indexOf(spot))+'<span>'+labelSpot(spot,0)+'</span><small>'+p.votes.filter(v=>v.includes(meetKey(spot))).length+' / 2</small></div>').join('')+'</details>':'')+
+ voteMap(p)+chatLink(r,0)+foot(available?btn('mt-final',t('Propose this place','发送最终地点'),'primary',!p.winner):'',
+ btn('mt-restart',t('Choose new places','重新选址'),available?'secondary':'primary'),meetGuard(r));
+}
+// Only pre-written reply IDs are held. No phone numbers, profile links or private pin labels are sent.
+const quickLines=()=>[t('Let’s meet in a busy area.','选个人多的公共场所吧。'),t('Could we meet indoors?','可以在室内见面吗？'),t('An entrance would be easier to find.','入口附近更好找。'),t('I’ll check the map first.','我先看一下地图。'),t('Let’s vote on where to meet.','我们投票选地点吧。')];
+function meetModal(title){
+ const panel=document.createElement('dialog');panel.className='lightbox sceneMenu mDialog';
+ panel.setAttribute('aria-label',title);
+ panel.innerHTML='<div class="dialogHead"><h2>'+title+'</h2><button type="button" aria-label="'+t('Close','关闭')+'" data-close>'+ico('close')+'</button></div><div class="mDialogBody"></div>';
+ panel.addEventListener('click',e=>{if(e.target===panel||e.target.closest('[data-close]'))panel.close()});
+ panel.onclose=()=>panel.remove();document.body.appendChild(panel);panel.showModal();return panel;
+}
+function chatAllowed(r,p){
+ if(!p?.chatUntil||Date.now()>=p.chatUntil||!meetingPhases.includes(p.stage)||r.plan!==p)return false;
+ return r.status==='accepted';
+}
+function startChatClock(r,p){
+ clearTimeout(p.timer);
+ p.timer=setTimeout(()=>{
+   if(r.plan!==p)return;
+   p.messages.length=0;p.chatUntil=0;
+   if(view.current===r.id&&[39,40].includes(step)){
+    document.querySelector('dialog.mChat[open]')?.close();render();
+   }
+ },Math.max(1,p.chatUntil-Date.now()));
+}
+function chatLink(r,side){
+ const p=r.plan;
+ if(!p.chatUntil||!meetingPhases.includes(p.stage))return '';
+ if(!chatAllowed(r,p)){p.messages.length=0;return '<p class="brief">'+t('Chat closed. You can still vote.','临时聊天已结束，仍可投票。')+'</p>'}
+ const last=p.messages.at(-1);
+ const preview=last?meetPerson(r,last.side)+' · '+quickLines()[last.line]:t('Preset replies only · 10 min','仅限固定回复 · 10 分钟');
+ return btn('mt-chat',ico('mail')+'<span><b>'+t('Temporary chat','临时聊天')+'</b><small>'+preview+'</small></span>'+ico('right'),'mChatLink');
+}
+function openTempChat(r,side){
+ const p=r.plan;
+ if(!chatAllowed(r,p)){render();return}
+ const d=meetModal(t('Temporary chat','临时聊天'));d.classList.add('mChat');
+ const body=d.querySelector('.mDialogBody');
+ const draw=()=>{
+  const lines=quickLines(),count=p.messages.filter(m=>m.side===side).length;
+  const minutes=Math.max(1,Math.ceil((p.chatUntil-Date.now())/60000));
+  body.innerHTML='<p class="mLimit">'+ico('clock')+t('Up to '+minutes+' min left · Two replies each','剩余约 '+minutes+' 分钟 · 每人限两条')+'</p>'+
+   '<p class="brief">'+t('Only the replies below are allowed. Chat clears when time runs out or planning ends.','只可使用下方固定回复。到时、确认预约或结束协商后，聊天内容会清空。')+'</p>'+
+   '<div class="mBubbleList" role="log" aria-live="polite">'+(p.messages.length?p.messages.map(m=>'<div class="'+(m.side===side?'mSelf':'')+'"><small>'+meetPerson(r,m.side)+'</small><p>'+lines[m.line]+'</p></div>').join(''):'<p class="mEmpty">'+t('No messages yet','暂无消息')+'</p>')+'</div>'+
+   '<strong>'+meetPerson(r,side)+' · '+t('Quick replies','快捷回复')+'　'+count+' / 2</strong>'+
+   (count>=2?hint('',t('Reply limit reached. You can still vote.','回复次数已用完，仍可投票。')):'<div class="mQuick">'+lines.map((line,i)=>p.messages.some(m=>m.side===side&&m.line===i)?'':btn('quick-'+i,line,'mChip')).join('')+'</div>')+
+   '<div class="two">'+btn('mt-close',t('Close','关闭'),'secondary')+btn('mt-stop',t('End or block','退出或屏蔽'),'link danger')+'</div>';
+ };
+ body.onclick=e=>{
+  const a=e.target.closest('button')?.dataset.act;if(!a)return;
+  if(a==='mt-close'||a==='mt-stop'){d.close();if(a==='mt-stop')meetStopDialog(r);return}
+  if(!/^quick-[0-4]$/.test(a)||!chatAllowed(r,p)||current()!==r||side!==meetSide())return;
+  const line=Number(a.slice(6)),mine=p.messages.filter(x=>x.side===side);
+  if(mine.length>=2||mine.some(x=>x.line===line))return;
+  p.messages.push({side,line});draw();const list=body.querySelector('.mBubbleList');list.scrollTop=list.scrollHeight;render();
+ };
+ draw();
+}
+function meetStopDialog(r){
+ const d=meetModal(t('End this exchange?','结束这次交换吗？'));
+ const body=d.querySelector('.mDialogBody');
+ body.innerHTML='<p>'+t('This closes the request and clears votes and chat. Your collection stays as it is. Blocking also hides future matches with '+r.person+' for this demo.','这会关闭请求，清空投票和聊天，保留你的收藏。屏蔽后，本次演示也不会再匹配到 '+r.person+'。')+'</p>'+
+ btn('quit',t('End this exchange','结束这次交换'),'secondary danger')+btn('block',t('End and block '+r.person,'结束并屏蔽 '+r.person),'secondary danger')+btn('stay',t('Keep planning','继续协商'),'link');
+ body.onclick=e=>{
+   const a=e.target.closest('button')?.dataset.act;if(!a)return;
+   d.close();
+   if(current()!==r||!meetActive(r)||a==='stay')return;
+   if(a==='block')s.blocked.add(r.person);
+   touch(r,'cancelled');toInboxRoot();syncBack();
+ };
+}
+
+function tryBackup(p,side,spot){
+ if(p.stage!=='extras'||p.turn!==side||!spot)return false;
+ const a=p.backups[side];
+ if(a.length>=2||[...p.spots,...a].some(x=>meetSame(x,spot)))return false;
+ a.push({...spot,owner:side});
+ return true;
+}
+function meetAction(a,r){
+ if(!meetActive(r)||![39,40].includes(step))return;
+ const side=meetSide(),p=r.plan,stage=p.stage;
+ if(a==='mt-chat'){openTempChat(r,side);return}
+ if(a==='mt-stop'){meetStopDialog(r);return}
+ if(a==='mt-keep'&&r.place){
+  clearPlan(r);touch(r,'booked');go(13);return;
+ }
+ if(side!==p.turn){if(a==='mt-peer'&&p.turn===1)go(40);return}
+ if(a==='mt-self'&&['choice','returned','later','delegate'].includes(stage)){openPlan(r,side);return}
+ if(a==='mt-ask'&&['choice','later'].includes(stage)){movePlan(r,'delegate',1);return}
+ if(a==='mt-pass'&&stage==='delegate'){movePlan(r,'returned');return}
+ if(a==='mt-confirm'&&['proposal','final'].includes(stage)){
+   const spot=stage==='final'?p.winner:p.spots[p.by];
+   if(stage==='final'&&(side!==1||!mutualSpots(p).some(x=>meetSame(x,spot))))return;
+   if(stage==='proposal'&&side===p.by)return;
+   finishPlan(r,spot,p.when);return;
+ }
+ if(a==='mt-counter'&&stage==='proposal'){openPlan(r,side,'counter');return}
+ if((a==='mt-later'&&['proposal','final'].includes(stage))||
+    (a==='mt-restart'&&['result','final'].includes(stage))){
+  clearPlan(r);r.plan=planFresh();movePlan(r,a==='mt-later'?'later':'choice');return;
+ }
+ if(stage==='extras'){
+  if(a.startsWith('mt-extra-')){
+    const id=a.slice(9);if(!Object.hasOwn(venues,id))return;
+    const set=p.backups[side],i=set.findIndex(x=>x.id===id);
+    if(i>=0)set.splice(i,1);else tryBackup(p,side,{id});
+    render();return;
+  }
+  if(a==='mt-pin'&&p.backups[side].length<2){
+   view.formSide=side;view.formMode='spare';view.autoPin=false;view.pin=null;view.pinLabel='';go(24);return;
+  }
+  if(/^mt-rmpin-[01]$/.test(a)){
+   const i=Number(a.at(-1));if(p.backups[side][i]?.id==='custom')p.backups[side].splice(i,1);
+   render();return
+  }
+  if(a==='mt-add'&&p.backups[side].length===2){
+    if(side===0)movePlan(r,'extras',1);
+    else if(p.backups[0].length===2)movePlan(r,'ballot',0);
+    return
+  }
+ }
+ if(stage==='ballot'){
+   const picked=p.picks[side];
+   if(/^mt-select-[0-5]$/.test(a)){
+     const spot=allCandidates(p)[Number(a.at(-1))];if(!spot)return;
+     const key=meetKey(spot),i=picked.indexOf(key);
+     if(i>=0)picked.splice(i,1);else picked.push(key);
+     render();return;
+   }
+   if(a==='mt-none'||(a==='mt-vote'&&picked.length)){
+    p.votes[side]=a==='mt-none'?[]:[...picked];
+    if(side===0)movePlan(r,'ballot',1);
+    else if(p.votes[0])movePlan(r,'result',0);
+    return;
+   }
+ }
+ if(stage==='result'){
+   const eligible=mutualSpots(p);
+   if(/^mt-pick-[0-5]$/.test(a)){
+     const spot=allCandidates(p)[Number(a.at(-1))];
+     if(eligible.includes(spot)){p.winner=spot;render()}
+     return
+   }
+   if(a==='mt-final'&&eligible.includes(p.winner))movePlan(r,'final',1);
+ }
+}
+// Fixed starting frames for a class demo. The live flow never accepts an offer for the other student.
+function rehearsalNegotiation(r,id){
+ const p=r.plan;
+ if(id==='card-consent'){go(39);return}
+ p.when='noon';p.by=0;p.spots[0]={id:'library',owner:0};
+ if(id==='place-pending'||id==='peer-plan-shot'){
+   movePlan(r,'proposal',1);if(id==='peer-plan-shot'){go(40)}return;
+ }
+ p.spots[1]={id:'cafe',owner:1};p.chatUntil=Date.now()+600000;startChatClock(r,p);
+ if(id==='place-chat'){movePlan(r,'extras');return}
+ p.messages=[{side:0,line:1},{side:1,line:4}];
+ p.backups=[[{id:'hall'},{id:'center'}],[{id:'store'},{id:'quad'}]];
+ if(id==='place-vote'){movePlan(r,'ballot');return}
+ const all=allCandidates(p);
+ p.votes=[[0,1,3],[1,3,4]].map(choices=>choices.map(i=>meetKey(all[i])));
+ movePlan(r,'result');
+}
+
+
 function picker(r){
  const p=view.pin,ph=t('e.g. Library help desk','例如 图书馆咨询台');
- return heading(t('Choose a place','选择地点'),t('Tap the map or name a public spot. Use a fictional location.','点选地图或填写虚构的公共地点。'),names()[r.camp])+
+ return heading(t('Choose a place','选择地点'),t('Choose a public place. Only the pin is visible to the other person.','请选择公开地点。对方只会看到地图标记。'),names()[r.camp])+
  `<div id="mapFrame">${map(p)}</div><div class="nearby">${Object.keys(venues).map(id=>btn('pin-'+id,names()[id],'',false,'aria-pressed="'+(id===p?.id)+'"')).join('')}</div>`+
- `<label class="formLabel">${t('Custom meeting point','自定义会面点')}<input id="spot" autocomplete="off" maxlength="36" placeholder="${ph}" value="${esc(view.pinLabel)}"></label><div class="brief" id="pinName" aria-live="polite">${pinCaption()}</div>`+
- foot(btn('usePlace',t('Use this place','使用此地点'),'primary',!p))
+ `<label class="formLabel">${t('Private label for your pin','自定义地点备注 · 仅自己可见')}<input id="spot" autocomplete="off" maxlength="36" placeholder="${ph}" value="${esc(view.pinLabel)}"></label><div class="brief" id="pinName" aria-live="polite">${pinCaption()}</div>`+
+ '<div class="brief" id="pinDuplicate" role="status"></div>'+foot(btn('usePlace',t('Use this place','使用此地点'),'primary',!p))
 }
 function pinCaption(){return view.pin?ico('pin')+' '+placeName(view.pin):t('Choose a building or drop a pin anywhere.','可以点选建筑，或在地图上任意位置放置标记。')}
 function customPin(x,y){
  view.pin={id:'custom',x:Math.round(Math.max(4,Math.min(340,x))),y:Math.round(Math.max(5,Math.min(219,y))),label:view.pinLabel.trim()};
 }
 function refreshPin(){
+ if($('#pinDuplicate'))$('#pinDuplicate').textContent='';
  $('#mapFrame').innerHTML=map(view.pin);$('#pinName').innerHTML=pinCaption();
  document.querySelectorAll('.nearby button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.act==='pin-'+view.pin?.id)));
  $('[data-act="usePlace"]').disabled=!view.pin;
 }
 function choosePin(id){view.autoPin=false;view.pin={id};view.pinLabel='';$('#spot').value='';refreshPin()}
 function receipt(r){
- return heading(t('Meetup confirmed','预约已确认'),t(r.person+' agreed to this plan in the demo.',r.person+' 已在演示中接受此预约。'),names()[r.camp])+
+ return heading(t('Meetup confirmed','预约已确认'),t('You and '+r.person+' agreed on this place and time.','你和 '+r.person+' 都已同意这个地点和时间。'),names()[r.camp])+
  customRecap(r)+`<div class="receipt-row"><small>${t('Public place','公开地点')}</small><strong>${placeName(r.place)}</strong><p class="brief">${noteFor(r.place)}</p></div><div class="receipt-row"><small>${t('Campus time','校园时间')}</small><strong>${names()[r.time]}</strong></div>`+
  hint(r.arrived?t('You arrived','你已抵达'):t('The exchange is still open','交换尚未完成'),t('Check the items in person. Your collection changes only when you both confirm.','先当面核对物品。双方确认交接后才会更新收藏。'),r.arrived?'good':'warn')+
  foot(btn('navigate',ico('nav')+(r.arrived?t('View route again','再次查看路线'):t('Navigate','开始导航')),r.arrived?'secondary':'primary'),btn('inspect',t('Check items at meetup','已见面，核对物品'),r.arrived?'primary':'secondary'),btn('editPlan',t('Change place or time','修改地点或时间'),'link'),cancelBtn());
@@ -1192,11 +1690,12 @@ function navPage(r,outing=false){
 
 /* Every list row owns a copy of its pair, booking and handover state. */
 function statusLabel(r){
- return {sent:t('Sent','待对方回复'),incoming:t('Needs reply','待我回复'),accepted:t('Pick a place','待约见'),booked:r.arrived?t('Arrived','已到达'):t('Booked','已预约'),handover:t('Check items','待核验'),waiting:t('Confirming','待对方确认'),declined:t('Declined','已拒绝'),cancelled:t('Cancelled','已取消'),done:t('Completed','已完成')}[r.status];
+ if(r.status==='accepted')return meetingTitle(r);
+ return {sent:t('Pending','等待同意'),incoming:t('Needs reply','待我回复'),booked:r.arrived?t('Arrived','已到达'):t('Booked','已预约'),handover:t('Check items','待核验'),waiting:t('Confirming','待对方确认'),declined:t('Declined','已拒绝'),cancelled:t('Cancelled','已取消'),done:t('Completed','已完成')}[r.status];
 }
 function requestRow(r){
  const colour=['sent','incoming','waiting'].includes(r.status)?'wait':r.status==='accepted'?'blue':['declined','cancelled'].includes(r.status)?'quiet':'';
- const line=r.place&&!['cancelled','declined'].includes(r.status)?placeName(r.place)+' · '+names()[r.time]:ctx(r);
+ const line=r.plan?.when?sameTime(r)+' · '+t('Not confirmed','尚未约定'):r.place&&!['cancelled','declined'].includes(r.status)?placeName(r.place)+' · '+names()[r.time]:ctx(r);
  return btn('open-'+r.id,
   `<span class="top"><span class="who"><span class="avatar ${r.incoming?'ochre':''}">${r.person[0]}</span>${(r.incoming?t('From ','来自 '):t('To ','发给 '))+r.person}</span><span class="flag ${colour}">${statusLabel(r)}</span></span>`+
   `<span class="trade">${miniItem(r.give)}${ico('right')}${miniItem(r.get)}</span><small class="${r.place&&!clearTrade(r)?'now':''}">${line}</small>`,'request');
@@ -1218,16 +1717,14 @@ function requestPage(r){
   return heading(t('Trade with '+r.person+'?','与 '+r.person+' 交换吗？'),ctx(r),t('Received request','收到请求'))+
    summary(r)+`<p>${t('“I have a spare '+itemName(r.get)+'. Would you like to swap after class?”','“我有多余的 '+itemName(r.get)+'。下课后一起交换吗？”')}</p>`+
    hint('',busy?t('This item is in another request. Resolve it before accepting.','该物品有进行中的请求。处理后才可以接受。'):data)+
-   foot(btn('accept',t('Accept and plan meetup','接受并约见'),'primary',!!busy),btn('decline',t('Decline request','拒绝请求'),'link danger'));
+   foot(btn('accept',t('Accept exchange','同意交换'),'primary',!!busy),btn('decline',t('Decline request','拒绝请求'),'link danger'));
  }
  if(['declined','cancelled'].includes(r.status)){
   return heading(statusLabel(r),ctx(r),t('Exchange with ','与以下同学的交换 ')+r.person)+summary(r)+
    hint(t('Request closed','请求已结束'),t('There is no meetup for this request. Your collection is unchanged.','这条请求没有待赴的预约。收藏没有改变。'))+
    foot(btn('inbox',t('Back to request list','返回请求列表')),btn('shelf',t('My collection','我的收藏'),'link'));
  }
- return heading(t('Request sent','请求已发出'),t('Waiting for '+r.person+' to accept the exchange.','等待 '+r.person+' 接受交换。'))+
-  summary(r)+hint(t('Nothing booked yet','尚未预约'),data)+
-  foot(btn('reply',t('View '+r.person+'’s reply','查看 '+r.person+' 的回复')),btn('inbox',t('View all requests','查看全部请求'),'secondary'),btn('peer',t('View '+r.person+'’s side', '切换到 '+r.person+' 的视角'),'link'),cancelBtn());
+ return waitForExchange(r);
 }
 function inspectCopy(p){
  const ids=[p.give,p.get];
@@ -1855,7 +2352,7 @@ function joCut(){
  if(step===42)return heading(t('Meet at the library?','在图书馆见面吗？'),sub,t('Lin’s proposal','Lin 的预约提议'))+
   hint(t('Request accepted','请求已接受'),t('Lin suggested this public meeting point.','Lin 提出了以下公开会面地点。'),'good')+
   field(t('Public place','公开地点'),names().library)+field(t('Campus time','校园时间'),names().noon)+
-  foot(btn('joBook',t('Agree to meetup','同意预约')),btn('joNo',t('Decline meetup','拒绝预约'),'link danger'));
+  foot(btn('joBook',t('Agree to meetup','同意预约')),btn('joPick',t('I’ll pick a place too','我也想选址'),'secondary'),btn('joNo',t('Decline meetup','拒绝预约'),'link danger'));
  if(step===43)return heading(t('Meetup confirmed','预约已确认'),sub)+field(names().library,names().noon)+
   summary(pair)+hint('',t('Meet Lin and inspect both items before you trade.','见到 Lin 后，先核对双方物品再交换。'),'warn')+
   foot(btn('joCheck',t('Check items at meetup','已见面，核对物品')),btn('joNo',t('Cancel meetup','取消预约'),'link danger'));
@@ -1966,7 +2463,7 @@ function peerView(r){
  const from={...r,person:'Lin',give:r.get,get:r.give};
  return heading(t('Trade with Lin?','与 Lin 交换吗？'),ctx(r),t(r.person+'’s phone',r.person+' 的手机'))+summary(from)+
  hint(t('Received request','收到的请求'),t('“Would you like to trade on campus?”','“你愿意在校内交换这两件周边吗？”'))+
- foot(btn('peerYes',t('Accept and return to Lin','接受并回到 Lin 的手机')),btn('peerNo',t('Decline request','拒绝请求'),'secondary'),btn('sentBack',t('Back to Lin’s phone','返回 Lin 的手机'),'link'));
+ foot(btn('peerYes',t('Accept exchange','同意交换请求')),btn('peerNo',t('Decline request','拒绝请求'),'secondary'),btn('sentBack',t('Back to Lin’s phone','返回 Lin 的手机'),'link'));
 }
 
 
@@ -1981,6 +2478,8 @@ function render(enter=false,celebrate=false){
  case 36:html=ownItemPage();break;
  case 37:html=peerView(r);break;
  case 38:html=directory();break;
+ case 30:html=matchingScreen();break;
+ case 39:case 40:html=meetPage(r,meetSide());break;
  case 41:case 42:case 43:case 44:case 45:case 46:case 47:html=joCut();break;
  case 1:compact=false;html=intro();break;
  case 2:compact=false;html=home();break;
@@ -2005,7 +2504,7 @@ function render(enter=false,celebrate=false){
 
   const id=watchKey(),saved=s.saved.has(id);
   html=heading(t('No match yet','暂时没有匹配'),ctx())+hint(t('Your lists are saved','清单已保留'),t('No one on this campus has what you want and wants your spare. Try another pair.','校内暂时没人能与你互换。可以换一组物品试试。'))+
-  '<div>'+field(t('You offer','你换出'),list().offer.map(itemName).join(t(', ','、')))+field(t('You want','你想要'),list().wish.map(itemName).join(t(', ','、')))+'</div>'+
+  mailNotice()+'<div>'+field(t('You offer','你换出'),list().offer.map(itemName).join(t(', ','、')))+field(t('You want','你想要'),list().wish.map(itemName).join(t(', ','、')))+'</div>'+
   foot(btn('shelf',t('Edit my list','编辑清单')),btn('watch',ico(saved?'check':'bell')+(saved?t('Search saved · Undo','已保存搜索 · 撤销'):t('Save search','保存此次搜索')),'secondary'),btn('prefs',t('Change campus or series','修改校园或作品'),'link'));break;
  }
  case 20:case 28:{
@@ -2036,21 +2535,24 @@ function watchKey(){const l=list();return [s.camp,s.series,[...l.offer].sort().j
 function openEditor(k){
  const saved=drafts.get(keyOf(k));Object.assign(view,{kind:k,query:'',draft:[...list()[k]],show:'all',page:0},saved||{});view.draft=view.draft.filter(i=>!list()[category(k)].includes(i));go(k==='offer'?4:7);
 }
-function openPlan(r){
- const d=r.status==='accepted'?plans.get(r.id):null;view.place=d?.place?{...d.place}:r.place?{...r.place}:null;s.when=d?.when||r.time;go(12);
-}
 function openRequest(r){
  if(!r)return;
  view.current=r.id;
- if(r.status==='accepted'){openPlan(r);return}
+ if(r.status==='accepted'){if(!r.plan)r.plan=planFresh();go(39);return}
  go(({sent:11,incoming:26,booked:13,handover:14,waiting:15,done:16,declined:27,cancelled:27})[r.status]);
 }
 function beginWalk(){const saved=walks.get(view.current);view.start=saved?.start||'south';view.walk=saved?.walk||0;go(25)}
 function perform(a){
  const r=current(),p=partner();
+ if(a.startsWith('mt-')){meetAction(a,r);return}
  if(a.startsWith('cl-')||a==='leave'){clubAction(a);return}
  if(a.startsWith('zoom-')){lightbox(a.slice(5));return}
  if(step>=41&&step<=47){
+  if(step===42&&a==='joPick'){
+    const pair=view.mika?{camp:'east',series:'any',give:'pink',get:'arcaea',person:'Mika'}:partners[0];
+    const d=newRequest(pair);d.plan=planFresh();touch(d,'accepted');rehearsalNegotiation(d,'peer-plan-shot');
+    openPlan(d,1,'counter');return
+  }
   const next={joYes:42,joNo:46,joBook:43,joCheck:44,joDone:45,joAgain:47,joStart:41,'open-50':view.joStatus==='done'?45:view.joStatus==='declined'?46:41}[a];
   if(next===45)view.joStatus='done';if(next===46)view.joStatus='declined';
   if(next===41){view.joStatus='incoming';view.checked=false;view.handed=false}
@@ -2093,43 +2595,51 @@ function perform(a){
   case 'photo':$('#itemPhoto').click();break;
   case 'noPhoto':discardPhoto(view.good);Object.assign(view.good,{image:'',failed:false,loading:false,version:(view.good.version||0)+1});render();break;
   case 'noMatch':go(19);break;
-  case 'peer':go(37);break;
+  case 'peer':case 'reply':if(r?.status==='sent')go(37);break;
   case 'sentBack':go(11);break;
-  case 'peerYes':touch(r,'accepted');openPlan(r);break;
-  case 'peerNo':touch(r,'declined');go(27);break;
+  case 'peerYes':if(step===37&&r?.status==='sent'&&!reserved(r)&&!s.blocked.has(r.person))beginMeeting(r);break;
+  case 'peerNo':if(step===37&&r?.status==='sent'){touch(r,'declined');go(27)}break;
   case 'moreItems':view.page++;render();break;
   case 'prevItems':view.page--;render();break;
   case 'selected':case 'allItems':view.show=a==='allItems'||view.show==='selected'?'all':'selected';view.query='';view.page=0;render();break;
   case 'save':drafts.delete(keyOf());list()[view.kind]=[...view.draft];updateShelf();view.notice='saved';render();break;
-  case 'matches':if(list().offer.length&&list().wish.length){view.pair=matches()[0];go(view.pair?8:19,true)}break;
+  case 'matches':if(list().offer.length&&list().wish.length){
+    const all=matches(),known=all.find(x=>existing(x));
+    if(known&&all.length===1){openRequest(existing(known));break}
+    s.looking.add(watchKey());go(30)
+   }break;
+  case 'revealMatch':if(step===30){s.looking.delete(watchKey());view.pair=matches()[0];go(view.pair?8:19,true)}break;
   case 'savedSearches':go(31);break;
   case 'watch':s.saved.has(watchKey())?s.saved.delete(watchKey()):s.saved.set(watchKey(),{camp:s.camp,series:s.series,offer:[...list().offer],wish:[...list().wish]});render();break;
   case 'results':go(8);break;
   case 'details':go(9);break;
   case 'review':go(10);break;
-  case 'send':if(step===10&&p){const prev=existing(p)||reserved(p);if(prev)openRequest(prev);else{touch(newRequest(p),'sent');go(11)}}break;
+  case 'send':if(step===10&&p&&!s.blocked.has(p.person)){const prev=existing(p)||reserved(p);if(prev)openRequest(prev);else{touch(newRequest(p),'sent');go(11)}}break;
   case 'inbox':view.filter=lastFilter;go(23);break;
   case 'backInbox':go(23);break;
-  case 'accept':if(reserved(r))return;
-  case 'reply':touch(r,'accepted');openPlan(r);break;
-  case 'editPlan':openPlan(r);break;
-  case 'places':view.autoPin=false;view.pin=view.place?{...view.place}:null;view.pinLabel=view.pin?.label||'';go(24);break;
-  case 'usePlace':if(view.pin){view.place={...view.pin};go(12)}break;
-  case 'plan':go(12);break;
-  case 'book':
-   if(view.place&&s.when){
-    r.place={...view.place};r.time=s.when;r.checked=false;r.handed=false;r.arrived=false;
-    touch(r,'booked');go(13)
+  case 'accept':if(step===26&&r?.status==='incoming'&&!reserved(r)&&!s.blocked.has(r.person))beginMeeting(r);break;
+  case 'editPlan':if(step===13&&r.status==='booked')openPlan(r,0,'edit');break;
+  case 'places':if(step===12){view.autoPin=false;view.pin=view.place?{...view.place}:null;view.pinLabel=view.pin?.label||'';go(24)}break;
+  case 'usePlace':
+   if(step===24&&view.pin){
+    if(view.formMode==='spare'){
+      if(!meetActive(r)||!tryBackup(r.plan,view.formSide,{...view.pin})){
+       $('#pinDuplicate').textContent=t('Already on the list. Pick another spot.','这个地点已经选过，请选另一个。');return;
+      }
+      go(view.formSide?40:39);break
+    }
+    view.place={...view.pin};go(12);
    }break;
-  case 'receipt':if(!r.handed){r.status='booked';go(13)}break;
-  case 'navigate':beginWalk();break;
+  case 'book':submitMeeting(r);break;
+  case 'receipt':if(r?.place&&['booked','handover'].includes(r.status)&&!r.handed){r.status='booked';go(13)}break;
+  case 'navigate':if(r?.status==='booked'&&r.place&&step===13)beginWalk();break;
   case 'nextStep':
    if(view.walk<routePoints(r).length-1){
     view.walk++;if(view.walk===routePoints(r).length-1)r.arrived=true;
     render(true);
    }else{touch(r,'handover');go(14)}break;
   case 'prevStep':view.walk=Math.max(view.walk-1,0);render();break;
-  case 'inspect':touch(r,'handover');go(14);break;
+  case 'inspect':if(r?.status==='booked'&&r.place){touch(r,'handover');go(14)}break;
   case 'confirm':if(step===14&&r.checked&&r.handed){touch(r,'waiting');go(15)}break;
   case 'finish':if(step===15&&r.status==='waiting'){
    const l=list(r.camp,r.series);
@@ -2256,7 +2766,7 @@ const visits=[],drafts=new Map(),noteDrafts=new Map(),plans=new Map(),walks=new 
 const shelfPage=n=>[3,5,6].includes(n);
 const pageKey=n=>shelfPage(n)?3:n;
 const rootPages=[2,3,23];
-const requestPages=[11,12,13,14,15,16,17,18,20,24,25,26,27,28,37];
+const requestPages=[39,40,11,12,13,14,15,16,17,18,20,24,25,26,27,28,37];
 const savedList=()=>list().offer.length?(list().wish.length?6:5):3;
 let lastFilter='all',duringLaunch=false,moveInProgress=false,softReturn=false,scrollToken=0;
 const keyOf=(kind=view.kind)=>[s.camp,s.series,kind].join('/');
@@ -2267,7 +2777,7 @@ function navReset(){
 }
 function snapshot(){
  const v={...view,draft:[...view.draft],place:view.place?{...view.place}:null,pin:view.pin?{...view.pin}:null};
- return {n:step,v,series:s.series,camp:s.camp,when:s.when||'',draftSeries:s.draftSeries,ownSeries:s.ownSeries,draftCamp:s.draftCamp,scroll:window.scrollY};
+ return {n:step,v,stamp:meetStamp(current()),series:s.series,camp:s.camp,when:s.when||'',draftSeries:s.draftSeries,ownSeries:s.ownSeries,draftCamp:s.draftCamp,scroll:window.scrollY};
 }
 function cacheEdits(){
  if([4,7,36].includes(step)&&view.kind){
@@ -2278,7 +2788,7 @@ function cacheEdits(){
     else noteDrafts.delete(keyOf());
    }
  }
- if(step===12&&current())plans.set(view.current,{place:view.place&&{...view.place},when:s.when});
+ if(step===12&&current())plans.set(view.current,{actor:view.formSide,mode:view.formMode,stamp:meetStamp(current()),place:view.place&&{...view.place},when:s.when});
  if(step===35)clubBoard().paths.set(view.outing,{start:view.start,walk:view.walk});
  if(step===25&&current())walks.set(view.current,{walk:view.walk,start:view.start});
 }
@@ -2288,8 +2798,9 @@ function backValid(z){
  if(z.series!==s.series&&![1,23].includes(z.n))return false;
  if(z.n===31&&!s.saved.size)return false;
  if(z.n===36&&z.v.good!==noteDrafts.get([z.camp,z.series,z.v.kind].join('/')))return false;
+ if(z.n===30)return s.looking.has(watchKey())&&list().offer.length&&list().wish.length;
  if([8,9,10].includes(z.n)){
-  const p=z.v.pair;if(!p||!list().offer.includes(p.give)||!list().wish.includes(p.get))return false;
+  const p=z.v.pair;if(!p||s.blocked.has(p.person)||!list().offer.includes(p.give)||!list().wish.includes(p.get))return false;
   if(z.n===10&&existing(p))return false;
  }
  if(z.n===19&&(!list().offer.length||!list().wish.length))return false;
@@ -2303,7 +2814,9 @@ function backValid(z){
  if(!requestPages.includes(z.n))return true;
  const r=s.requests.find(x=>x.id===z.v.current);
  if(!r)return false;
- const valid={sent:[11,37,20],incoming:[26,28],accepted:[12,24,20],booked:[12,13,24,25,20],handover:r.handed?[14]:[13,14,25,20],waiting:[15],done:[16,17,18],cancelled:[27],declined:[27]};
+ if([12,24,39,40].includes(z.n)&&z.stamp!==meetStamp(r))return false;
+ if(z.n===40&&r.plan?.turn!==1)return false;
+ const valid={sent:[11,37,20],incoming:[26,28],accepted:[12,24,20,39,40],booked:[12,13,24,25,20],handover:r.handed?[14]:[13,14,25,20],waiting:[15],done:[16,17,18],cancelled:[27],declined:[27]};
 
  return !!valid[r.status]?.includes(z.n);
 }
@@ -2337,7 +2850,8 @@ function seedParents(){
    if(step===35)parents.push(34);
  }else if(step!==23&&requestPages.includes(step)){
    parents.push(23);
-   if(step===24)parents.push(12);
+   if([24,12,40].includes(step)&&current()?.status==='accepted')parents.push(39);
+   if(step===24&&view.formMode!=='spare')parents.push(12);
    if(step===25||step===14&&!current()?.handed||step===12&&current()?.place)parents.push(13);
    if(step===18)parents.push(16);
    if(step===37)parents.push(11);
@@ -2420,7 +2934,8 @@ function backOne(){
    go(1);return true;
  }
  if(step===36){go(view.kind==='offer'?4:7);return true}
- if(step===24){go(12);return true}
+ if(step===24){go(view.formMode==='spare'?(view.formSide?40:39):12);return true}
+ if(step===40||step===12&&curr?.status==='accepted'){go(39);return true}
  if(step===25||step===12&&curr?.place||step===14&&!curr?.handed){
    if(curr?.status==='handover')curr.status='booked';
    go(13);return true
@@ -2431,7 +2946,7 @@ function backOne(){
  if(step===17){const q=clubTrade();if(q&&view.room.request){view.current=q.id;go(16)}else enterDirectory();return true}
  if(step===18){go(16);return true}
  if(step===10||step===9){go(step-1);return true}
- if([4,7,8,19,31].includes(step)){updateShelf();return true}
+ if([4,7,8,19,30,31].includes(step)){updateShelf();return true}
  if(shelfPage(step)||step===23){go(2);return true}
  toInboxRoot();return true;
 }
@@ -2461,7 +2976,7 @@ function remember(old,a){
   while(visits.at(-1)?.n===10)visits.pop();
   lastFilter='all';view.filter='all';return
  }
- if(['accept','reply','peerYes','peerNo','book','confirm','finish','abort'].includes(a)){
+ if(['accept','peerYes','peerNo','book','confirm','finish','abort'].includes(a)||a.startsWith('mt-')&&old.stamp!==meetStamp(current())){
    const r=current();const scope=old.v.current;
    if(['abort','book','finish'].includes(a)){plans.delete(scope);walks.delete(scope)}
    const i=findBack(23);
@@ -2482,6 +2997,7 @@ function remember(old,a){
    const i=priorScreen(step,view);
    if(i>=0){visits.length=i;return}
  }
+ if(a==='joPick'){visits.length=0;const z=snapshot();visits.push({...z,n:23},{...z,n:39},{...z,n:40});return}
  if(a==='joDone'||a==='joNo'||a==='joStart'||a==='joAgain'){visits.length=0;return}
  if(n===2){visits.length=0;return}
  const previous=priorScreen(step,view);
@@ -2493,7 +3009,7 @@ function remember(old,a){
  // Going up to a tab from its own detail is a return, even if the tab
  // was bypassed on the way in (e.g. sending straight from match details).
  const requestChild=x=>requestPages.includes(x)&&x!==23&&!clubStep(x);
- const listChild=x=>[4,7,8,9,10,19,31,36].includes(x);
+ const listChild=x=>[4,7,8,9,10,19,30,31,36].includes(x);
  if(n===23&&requestChild(old.n)||n===3&&listChild(old.n)){
    const belongs=n===23?requestChild:listChild;
    while(visits.length&&belongs(visits.at(-1).n))visits.pop();
@@ -2530,21 +3046,21 @@ function runScene(id,worker){
 function scene(id,campus='east'){return runScene(id,i=>createScene(i,campus))}
 function cue(id){return runScene(id,createCue)}
 function topBar(){
- const root=atStart(),peer=step>=41||step===37;
+ const root=atStart(),asOther=step===40||[12,24].includes(step)&&view.formSide===1,peer=step>=41||step===37||asOther;
  const canBack=!root;
  const left=canBack?btn('goBack',ico('back')+t('Back','返回'),'back'):'<span class="logo"><span class="mark" aria-hidden="true">G</span>谷友集</span>';
- const info=step===38?t('Campus community','校园社区'):clubStep(step)?(step===17?t('Campus community','校园社区'):step===35?t('Event route','活动路线'):t('Fan circle','同好圈')):step===1?t('Campus','校园'):step===2?ctx():peer?step===37?esc(current().person)+t('’s phone',' 的手机'):(view.mika?'Mika':'Jo')+t('’s phone',' 的手机'):
- [4,7,36].includes(step)?t('My lists','我的清单'):[12,13,24,25].includes(step)?t('Meetup','约见'):[14,15,16,17,18].includes(step)?t('Exchange','交接'):[11,20,23,26,27,28].includes(step)?t('Requests','请求'):t('My collection','我的收藏');
+ const info=step===38?t('Campus community','校园社区'):clubStep(step)?(step===17?t('Campus community','校园社区'):step===35?t('Event route','活动路线'):t('Fan circle','同好圈')):step===1?t('Campus','校园'):step===2?ctx():peer?step===37||asOther?esc(current().person)+t('’s phone',' 的手机'):(view.mika?'Mika':'Jo')+t('’s phone',' 的手机'):
+ [4,7,36].includes(step)?t('My lists','我的清单'):[12,13,24,25,39].includes(step)?t('Meetup','约见'):[14,15,16,17,18].includes(step)?t('Exchange','交接'):[11,20,23,26,27,28].includes(step)?t('Requests','请求'):t('My collection','我的收藏');
  const right=step===2?btn('prefs',ico('tune')+t('Campus','校园设置'),'textPref'):'<small>'+info+'</small>';
  return '<header>'+left+right+'</header>';
 }
 function paintDock(){
- const menu=$('#dock'),hidden=step===1||step>=41||step===37;
+ const menu=$('#dock'),hidden=step===1||step>=41||step===37||step===40||([12,24].includes(step)&&view.formSide===1);
  menu.hidden=hidden;
  document.body.classList.toggle('withDock',!hidden);
  if(hidden){menu.innerHTML='';return}
  const currentTab=clubStep(step)||step===38?17:step===2?2:(requestPages.includes(step)||step===23)?23:3;
- const pending=s.requests.filter(r=>r.status==='incoming').length;
+ const pending=s.requests.filter(needsMyReply).length;
  const tab=(n,a,ic,label)=>btn(a,ico(ic)+'<span>'+label+'</span>'+(n===23&&pending?'<span class="countDot" aria-label="'+pending+t(' new',' 条待回复')+'">'+pending+'</span>':''),'dockTab',false,(currentTab===n?'aria-current="page"':''));
  menu.setAttribute('aria-label',t('Main navigation','主导航'));
  menu.innerHTML=tab(2,'home','house',t('Home','首页'))+tab(3,'shelf','cards',t('My lists','清单'))+tab(23,'inbox','mail',t('Requests','请求'))+tab(17,'cl-home','people',t('Circles','同好圈'));
@@ -2606,10 +3122,12 @@ function createCue(id){
  if(id==='request'){go(10);return}
  const r=newRequest(partners[0]);touch(r,'sent');
  if(id==='reply'){go(23);return}
- touch(r,'accepted');openPlan(r);
+ r.plan=planFresh();touch(r,'accepted');
+ if(['card-consent','place-pending','place-chat','place-vote','place-result'].includes(id)){rehearsalNegotiation(r,id);return}
+ openPlan(r);
  if(id==='plan')return;
  if(id==='map'){act('places');return}
- view.place={id:'library'};s.when='noon';act('book');
+ finishPlan(r,{id:'library'},'noon');
  if(id==='booking')return;
  if(id==='route'){beginWalk();return}
  r.arrived=true;act('inspect');
@@ -2619,7 +3137,7 @@ function createCue(id){
  act('finish');
  if(id==='club')act('join');
 }
-const sceneIDs=['circles','swap','blue-cards','blue-circle','find-card','two-wishes','handshake','card-sent','card-reply','card-inbox','card-plan','card-map','card-booking','card-route','card-check','card-wait','card-finish','card-after','card-club','card-request','card-pick','card-fair','card-share','card-chat','mika-answer','mika-plan','mika-check','card-home'];
+const sceneIDs=['match-pending','card-consent','place-pending','place-chat','place-vote','place-result','circles','swap','blue-cards','blue-circle','find-card','two-wishes','handshake','card-sent','card-reply','card-inbox','card-plan','card-map','card-booking','card-route','card-check','card-wait','card-finish','card-after','card-club','card-request','card-pick','card-fair','card-share','card-chat','mika-answer','mika-plan','mika-check','card-home'];
 function createScene(id,campus='east'){
  resetState();s.camp=s.draftCamp=campus;s.series=s.draftSeries='any';
  if(id==='card-home'){go(2);return}
@@ -2636,6 +3154,7 @@ function createScene(id,campus='east'){
  if(id==='card-pick'){openEditor('wish');return}
  l.wish=['miku','arcaea'];
  if(id==='two-wishes'){updateShelf();return}
+ if(id==='match-pending'){s.looking.add(watchKey());go(30);return}
  if(id.startsWith('mika-')){view.mika=true;view.checked=view.handed=false;go(id==='mika-answer'?41:id==='mika-plan'?42:44);return}
  view.pair=matches().find(p=>p.get==='arcaea');
  if(id==='swap'){go(8,true);return}
@@ -2645,10 +3164,12 @@ function createScene(id,campus='east'){
  if(id==='card-sent'){go(11);return}
  if(id==='card-reply'){go(37);return}
  if(id==='card-inbox'){go(23);return}
- touch(r,'accepted');openPlan(r);
+ r.plan=planFresh();touch(r,'accepted');
+ if(['card-consent','place-pending','place-chat','place-vote','place-result'].includes(id)){rehearsalNegotiation(r,id);return}
+ openPlan(r);
  if(id==='card-plan')return;
  if(id==='card-map'){act('places');return}
- view.place={id:'library'};s.when='noon';act('book');
+ finishPlan(r,{id:'library'},'noon');
  if(id==='card-booking')return;
  if(id==='card-route'){beginWalk();return}
  r.arrived=true;act('inspect');
@@ -2682,7 +3203,14 @@ function sceneMenu(){
  ${sceneOpt('two-wishes','My two wishes','两份心愿')}
  ${sceneOpt('handshake','Compare the items','并排核对两件物品')}
  ${sceneOpt('card-inbox','Request list','请求列表')}
- ${sceneOpt('card-plan','Plan a meetup','约见和选地点')}
+ ${sceneOpt('match-pending','Wait for a match','等待匹配通知')}
+ ${sceneOpt('card-sent','Request pending','等待同意交换')}
+ ${sceneOpt('card-consent','Who chooses the place?','选择由谁选址')}
+ ${sceneOpt('card-plan','Suggest a place','我来选址')}
+ ${sceneOpt('place-pending','Meetup pending','等待确认地点')}
+ ${sceneOpt('place-chat','Two proposals & chat','双方选址与临时聊天')}
+ ${sceneOpt('place-vote','Vote on locations','对地点投票')}
+ ${sceneOpt('place-result','Shared choices','双方可去的地点')}
  ${sceneOpt('card-route','Walk to the library','步行去图书馆')}
  ${sceneOpt('card-check','Inspect and trade','当面验物和交接')}
  ${sceneOpt('card-wait','Wait for confirmation','等待另一方确认')}
