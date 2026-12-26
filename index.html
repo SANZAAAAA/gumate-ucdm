@@ -687,6 +687,110 @@ body.withDock:not(.capture):not(.film) .itemBottom:has(.primary:enabled) {
  .compareCol {gap:8px}
  .compareCol .i :is(.art-azusa,.art-misono) {padding:7%}
 }
+
+/* Circle discovery and the in-room switcher reuse the original GuMate palette. */
+#app[data-step="38"] header{margin-bottom:5px}
+#app[data-step="38"] main{gap:14px;min-width:0}
+#app[data-step="38"] h1{font-size:30px;letter-spacing:-.7px}
+#app[data-step="38"] section h2{font-size:18px;letter-spacing:-.25px}
+#app[data-step="38"] :lang(zh) h1,#app[data-step="38"] :lang(zh) h2{letter-spacing:0}
+.cTitle,.cTitle>span,.cSearch,.cFilters,.cRow,.cSwitch,.cRail,.cAll,.cJump,.cInvites>div:first-child,.cMore,.cNum,.cBadge{display:flex;align-items:center}
+.cTitle,.cInvites>div:first-child{justify-content:space-between;gap:6px}
+.cTitle>span,.cNum{gap:4px;font-size:13px;color:var(--dim);font-weight:600}
+.cTitle>span .icon,.cNum .icon,.cMore .icon{width:16px;height:16px;margin:0}
+.cSearch{border:1px solid #ced7ea;border-radius:13px;gap:9px;padding:0 11px;background:white;color:var(--dim)}
+.cSearch:focus-within{outline:2px solid var(--action);outline-offset:1px}
+.cSearch .icon{margin:0;flex:none;width:20px;height:20px}
+#app .cSearch input{width:100%;min-width:0;flex:1;border:0;min-height:45px;color:var(--ink);font-weight:500;font-size:16px;background:transparent;margin:0;padding:0;outline:0;box-shadow:none}
+#app .cSearch input::placeholder{font-size:15px;color:#62708e}
+.cFilters{border-bottom:1px solid var(--line);gap:20px;margin-top:-6px}
+#app .cFilters button{background:none;border:0;border-radius:0;min-height:43px;padding:4px 2px 7px;letter-spacing:0;font-size:16px;color:var(--dim);box-shadow:none;border-bottom:3px solid transparent}
+#app .cFilters button[aria-pressed=true]{color:var(--action);border-bottom-color:var(--action)}
+.cFilter span{font-size:13px;border-radius:18px;background:#e8ecfa;padding:2px 7px}
+.cSection+.cSection{margin-top:20px}
+.cFeatures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:10px}
+.cArt{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;background:var(--cBack,#e7edfe);width:56px;height:56px;flex:none;border-radius:14px;overflow:hidden}
+.c-indigo{--cBack:#e4eaff}.c-rose{--cBack:#fbe6ec}.c-sky{--cBack:#dfeffc}.c-mint{--cBack:#d9f2eb}.c-violet{--cBack:#ede6fd}.c-orange{--cBack:#ffead6}.c-butter{--cBack:#fff0c9}
+#app .cArt .i{width:95%;height:95%;display:grid;place-items:center;background:transparent;min-height:0;border:0;box-shadow:none;padding:0}
+#app .cArt .i img{width:100%;height:100%;max-height:100%;max-width:100%;object-fit:contain;padding:4%;margin:0}
+#app .cArt .i .paperArt{max-width:74%;max-height:78%;margin:0}
+#app .cArt .i .paperArt>.icon{height:68%;width:68%;margin:0}
+#app .cArt .i img.art-miku{padding:6%}
+#app .cArt .i img.art-pink{padding:2%}
+.cFeatured{position:relative;display:block;overflow:hidden;padding:0;text-align:left;min-height:0;border-radius:16px;border:1px solid #d8dfed;background:white}
+.cArt.cWide{width:100%;height:clamp(86px,25vw,110px);border-radius:0;background:linear-gradient(118deg,#fff6,transparent 68%),var(--cBack)}
+.cWide:before,.cWide:after{content:"";position:absolute;z-index:-1;width:68%;aspect-ratio:1;right:5%;top:15%;border:1px solid #fff9;border-radius:50%}
+.cWide:after{right:auto;left:-15%;top:-50%;width:85%;background:#fff4}
+#app .cWide .i{position:absolute;inset:1% 0 0 18%;width:64%;height:99%;filter:drop-shadow(0 3px 3px #1e27521f);overflow:visible}
+#app .cWide .i.second{inset:11% 0 0 40%;width:53%;height:85%;transform:rotate(9deg)}
+#app .cWide .i.second+.i.first{inset:0 0 0 5%;width:59%;transform:rotate(-7deg)}
+#app .cWide .i .paperArt{width:64px;height:68px}
+.cCapt{display:grid;gap:4px;padding:10px 11px 11px}
+.cCapt strong,.cRowText b{font-size:16px;line-height:1.22;overflow-wrap:anywhere;letter-spacing:-.15px}
+.cCapt small,.cRowText small{font-weight:500;font-size:13px;color:var(--dim);line-height:1.35}
+.cList{display:grid}
+.cRow{width:100%;text-align:left;gap:11px;border:0;border-bottom:1px solid #dfe4ed;border-radius:0;background:transparent;padding:12px 0}
+.cRow:last-child{border-bottom:0}
+.cRowText{flex:1;min-width:0;display:grid;gap:4px}
+.cRow>.icon:last-child{margin:0;color:var(--dim);width:16px;height:16px;flex:none}
+.cNum{font-size:13px;gap:3px}
+.cNum .icon{width:14px}
+.cBadge{gap:3px;color:#0c6352;background:#e3f5ed;border-radius:20px;padding:4px 7px;line-height:1.3;font-size:12px;white-space:nowrap}
+.cBadge .icon{margin:0;width:13px;height:13px}
+.cFeatured>.cBadge{position:absolute;top:6px;left:6px;background:#fff;box-shadow:0 1px 6px #19254811}
+.cNone{padding:32px 8px;display:grid;justify-items:center;gap:11px;text-align:center}
+.cNone>.icon{width:33px;height:33px;color:var(--action)}
+.cNone p,.cInvites p{font-weight:500;color:var(--dim);font-size:14px;line-height:1.45}
+.cSwitch{margin:-3px 0 -4px;min-width:0;max-width:100%;position:relative}
+.cSwitch:after{content:"";background:linear-gradient(90deg,transparent,var(--paper));inset:0 0 0 auto;width:18px;position:absolute;pointer-events:none}
+.cRail{min-width:0;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;gap:8px;padding:3px 15px 4px 0;scrollbar-width:none}
+.cRail::-webkit-scrollbar{display:none}
+#app .cRail button{white-space:nowrap;flex:none;gap:5px;box-shadow:none;min-height:37px;border-radius:22px;border:1px solid var(--line);background:white;font-size:13px;padding:3px 10px 3px 4px}
+#app .cRail .cAll{background:var(--soft);border-color:#dde3fa;color:var(--action);padding-inline:10px;font-size:13px}
+.cAll .icon{height:16px;width:16px;margin:0}
+.cJump .cArt{width:26px;height:26px;border-radius:50%}
+.cJump>span:last-child{max-width:145px;overflow:hidden;text-overflow:ellipsis}
+.cGuest{font-size:15px;font-weight:800}
+.cGuestA{background:#e3f2e7;color:#23634b}.cGuestB{background:#fae8dc;color:#974321}.cGuestC{background:#e6e7ff;color:#384895}.cGuestD{background:#f9e0ec;color:#8d3e60}
+.cMore{padding:0;gap:3px;border:0;background:transparent;color:var(--action);font-size:14px;min-height:36px;flex:none}
+.cInvites h2{font-size:18px}
+.cInvites .cRow{padding-block:8px}
+.cInvites .cArt{width:44px;height:44px;border-radius:10px}
+.cInvites p{margin:0 0 4px}
+.cInvites .cRowText{gap:2px}
+.clubBanner:is(.art-miku,.art-azusa,.art-misono,.art-arcaea,.art-stand,.art-pink,.art-pin){background:linear-gradient(112deg,#16284d,#56689f)}
+.clubBanner:is(.art-miku,.art-azusa,.art-misono,.art-arcaea,.art-stand,.art-pink,.art-pin) img{width:50%;object-fit:contain;padding:4px 3px;right:0}
+.clubBannerWords{position:relative;width:78%;min-width:0}
+.clubBannerWords b{line-height:1.14;text-wrap:balance}
+.clubBannerWords>span{line-height:1.28}
+.clubWide:is(.art-miku,.art-azusa,.art-misono,.art-arcaea,.art-stand,.art-pink,.art-pin){object-fit:contain;background:var(--soft);padding:6px}
+#app[data-step="17"] main{width:100%;min-width:0}
+#app[data-step="17"] .clubHeading h1{overflow-wrap:anywhere}
+@media(max-width:360px){
+ .cRow{gap:7px}.cRow>.cArt{width:46px;height:46px}
+ .cCapt{padding:9px}.cFeatures{gap:8px}
+ .cNum .icon,.cBadge .icon{display:none}
+ .cRowText b,.cCapt strong{font-size:15px}
+ .cInvites h2{font-size:16px}
+ #app .cSearch input::placeholder{font-size:13px}
+}
+
+#app .cRow .cPeek{background:var(--soft);color:var(--action);padding:5px 12px;font-size:14px;border-radius:14px}
+#app .cInvites button.cRow .cBadge+.cPeek{display:none}
+.cDraft small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cDraft .cRowText{display:block}
+.cDraft .cRowText small{display:block;margin-top:3px}
+#app .cAttend{width:100%;margin-top:9px}
+.cMore .icon{margin-left:4px}
+#app .clubBody>span:first-child,#app .clubFull,#app .clubComment>div span{font-size:16px}
+#app .cWide .i.first,#app .cWide .i.second{box-shadow:none!important;background:transparent!important}
+#app .cWide .i.first img,#app .cWide .i.second img{filter:drop-shadow(0 2px 3px #18244824)}
+#app .cWide .i.second{inset:8% 0 0 45%;width:53%;height:87%}
+#app .cWide .i.second+.i.first{left:3%;width:57%}
+#app .cRow:focus-visible,#app .cRail button:focus-visible{outline-offset:-2px}
+#app .cRail button{font-size:14px}
+#app .cRail .cAll{font-size:14px}
+
 </style><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="icon" type="image/png" href="./icon-192.png"><link rel="manifest" href="./manifest.webmanifest"></head>
 <body><div id="outer"><nav><button type="button" id="demo" aria-haspopup="dialog">Demo</button><button id="lang">中文</button><button id="reset">Restart</button></nav><div id="app" aria-label="GuMate"></div></div>
 <script>
@@ -802,7 +906,6 @@ function customRecap(r){
  return (withPhoto(r.give)||withPhoto(r.get)||s.extra[r.give]||s.extra[r.get])?'<div class="trade miniSwap">'+miniItem(r.give)+ico('right')+miniItem(r.get)+'</div>':''
 }
 function miniItem(id){return '<span class="miniItem">'+(s.extra[id]||withPhoto(id)?imageFor(id):'')+'<span>'+itemName(id)+'</span></span>'}
-function groupName(r){return r.series==='any'?t('Campus fan','校园'):names()[r.series]}
 function matches(){return pairedDemo()}
 function touch(r,status){
  r.status=status;
@@ -1150,18 +1253,163 @@ function handover(r){
  check('checked',t('Both items match the descriptions.','两件物品都与描述相符。'),r)+check('handed',t('We handed both items over.','我们已互相交付两件物品。'),r)+
  foot(btn('confirm',t('Confirm my side','确认我的交接'),'primary',!(r.checked&&r.handed)),r.handed?'<p class="brief">'+t('Confirm your side after the handover.','交接后请确认本人一侧。')+'</p>':cancelBtn());
 }
-const groupId=r=>r.camp+'/'+r.series;
+// Interests belong to a campus, never to the exchange form's "Any series" filter.
+// Only explicit joins, posts and RSVPs modify a circle. Trades can suggest more than one.
+const circleDefs={
+ cards:{name:['Transit cards','交通卡收藏'],cover:'arcaea',pair:'azusa',hue:'indigo',n:86,items:['arcaea','azusa','misono'],copy:['Card art and sleeves','卡面鉴赏与卡套'],tags:'交通卡 公交卡 上海 卡面 收藏卡 卡套 transit card sleeve metro arcaea blue archive'},
+ figures:{name:['Figure studio','手办摄影'],cover:'pink',pair:'miku',hue:'rose',n:54,items:['pink','miku'],copy:['Lighting and displays','布光、摆拍与开箱'],tags:'手办 模型 猫耳 公仔 摄影 盲盒 初音 miku figure photo shelf light pink cat ears'},
+ blue:{name:['Blue Archive','蔚蓝档案'],cover:'azusa',pair:'misono',hue:'sky',n:63,items:['azusa','misono'],copy:['Azusa and Mika collections','白洲梓与圣园未花周边'],tags:'ba 蔚蓝档案 碧蓝档案 蔚藍檔案 蓝档案 白洲梓 圣园未花 熊猫 米卡 白州梓 ブルアカ bluearchive shirasu azusa misono mika'},
+ arcaea:{name:['Arcaea','Arcaea 音游社'],cover:'arcaea',hue:'violet',n:47,items:['arcaea'],copy:['Rhythm games and card art','谱面挑战与双人款卡面'],tags:'韵律源点 音游 arcaea 对立 光 hikari tairitsu rhythm music game'},
+ miku:{name:['Miku fans','初音应援'],cover:'miku',hue:'mint',n:39,items:['miku'],copy:['Miku merch and fan projects','初音周边与应援企划'],tags:'初音 未来 初音ミク miku hatsune vocaloid ミク v家 39 应援'},
+ craft:{name:['Display lab','痛包与谷美'],cover:'stand',pair:'pin',hue:'butter',n:71,items:['pin','stand','sticker','bookmark','card'],copy:['Ita bags and handmade displays','吧唧排版与展示架手作'],tags:'手作 收纳 摆件 立牌 徽章 吧唧 痛包 谷美 自制 收藏 布置 ita bag display diy craft badge standee handmade'},
+ orbit:{name:['Orbit Pals','Orbit Pals'],cover:'pin',pair:'stand',hue:'orange',n:24,items:master.orbit,copy:['Pip and Luna collectors','太空猫 Pip 与月兔 Luna'],tags:'orbit pals pip luna 太空猫 月兔'},
+ sky:{name:['Sky Patrol','Sky Patrol'],cover:'jet',pair:'skycard',hue:'sky',n:32,items:master.sky,copy:['Aero pins and flight tickets','Aero 徽章与飞行纪念票'],tags:'sky patrol nimbus aero 飞机 云朵 飞行 纪念票'}
+};
+const circleIds=()=>[...Object.keys(circleDefs),...Object.keys(s.seriesData).filter(k=>!seriesCircle(k)||seriesCircle(k)===k)];
+const circleDef=id=>circleDefs[id]||{name:[esc(s.seriesData[id]),esc(s.seriesData[id])],cover:'bookmark',hue:'mint',n:9,items:[],copy:['Fan collections and meetups','同作周边与校内小聚'],tags:s.seriesData[id]||''};
+function seriesCircle(id){
+ if(id==='sky'||id==='orbit')return id;
+ const words=normalize(s.seriesData[id]||'');
+ if(!words)return '';
+ const known=['blue','arcaea','miku','orbit','sky','cards','figures','craft'].find(k=>circleDefs[k].tags.split(' ').some(word=>normalize(word)===words)||circleDefs[k].name.some(name=>normalize(name)===words));
+ return known||id
+}
+const circleName=id=>t(...circleDef(id).name);
+const circleKey=(camp,id)=>camp+'/'+id;
+const belongs=(camp,id)=>s.groups.has(circleKey(camp,id));
+const circleCount=(camp,id)=>circleDef(id).n+(camp==='east'?0:5)+Number(belongs(camp,id));
+const circleMemberText=(camp,id)=>circleCount(camp,id)+t(' members',' 位同好');
+const defaultCircles=['cards','figures','blue','arcaea','miku','craft','orbit','sky'];
+function interests(item){
+ if(!item)return [];
+ if(archiveCard(item))return ['blue','cards'];
+ if(item==='arcaea')return ['arcaea','cards'];
+ if(item==='miku')return ['miku','figures'];
+ if(item==='pink')return ['figures','craft'];
+ if(master.orbit.includes(item))return ['orbit','craft'];
+ if(master.sky.includes(item))return ['sky','craft'];
+ const custom=s.extra[item];
+ if(!custom)return [];
+ const words=normalize(custom.work+' '+custom.name);
+ return ['blue','miku','arcaea','orbit','sky','cards','figures','craft'].filter(id=>circleDef(id).tags.split(' ').some(v=>v.length>=2&&v!=='ba'&&v!=='39'&&words.includes(normalize(v))))
+}
+function suggestCircles(x){
+ const primary=interests(x.get), secondary=interests(x.give), series=seriesCircle(x.series);
+ return [...new Set([...primary,series,...secondary,'craft','cards','figures'].filter(Boolean))];
+}
+function suggestedForCampus(){
+ const done=s.requests.filter(r=>r.status==='done'&&r.camp===s.camp);
+ const l=list(),goods=[...l.wish,...l.offer];
+ const items=goods.flatMap(interests);
+ const preferred=[...done.slice(0,1).flatMap(r=>suggestCircles(r).slice(0,2)),seriesCircle(s.series),...items,...done.flatMap(r=>interests(r.get))].filter(Boolean);
+ return [...new Set([...preferred,...defaultCircles,...circleIds()])];
+}
+const roomID=r=>r.channel||r.chosenCircle||suggestCircles(r)[0];
+const groupId=r=>circleKey(r.camp,roomID(r));
+function groupName(r){return circleName(roomID(r))}
+function circleIcon(id,large=false){
+ const d=circleDef(id);
+ return '<span aria-hidden="true" class="cArt c-'+d.hue+(id==='cards'?' multiPass':'')+(large?' cWide':'')+'">'+(large&&d.pair?imageFor(d.pair,'second'):'')+imageFor(!large&&id==='cards'?'misono':d.cover,'first')+'</span>'
+}
+function describeMembership(id,camp){
+ const on=belongs(camp,id),board=s.boards.get(circleKey(camp,id));
+ if(!on||!board)return '';
+ const n=board.going.size;
+ if(board.draft.text||board.draft.attachment||board.draft.image)return t('Draft','有草稿');
+ if(n)return t(n+' going','已报名 '+n+' 场');
+ return t('Joined','已加入');
+}
+function circleLink(id,kind='list',camp=s.camp){
+ const c=circleDef(id),name=circleName(id),members=circleMemberText(camp,id),state=describeMembership(id,camp);
+ const label=state?'<span class="cBadge">'+ico('check')+state+'</span>':'';
+ if(kind==='feature'){
+   return btn('cl-open-'+id,circleIcon(id,true)+'<span class="cCapt"><strong>'+name+'</strong><small>'+members+'</small></span>'+label,'cFeatured')
+ }
+ const invite=kind==='invite',desc=invite?members:t(...c.copy);
+ return btn((invite?'cl-invite-':'cl-open-')+id,circleIcon(id)+'<span class="cRowText"><b>'+name+'</b><small>'+desc+'</small></span>'+(label||(!invite?'<span class="cNum">'+ico('people')+circleCount(camp,id)+'</span>':''))+ (invite?'<span class="cPeek">'+t('View','看看')+'</span>':''),'cRow')
+}
+function directoryResults(){
+ const q=normalize(view.circleQuery||''),mine=view.circleMine;
+ let ids=suggestedForCampus().filter(id=>!mine||belongs(s.camp,id));
+ if(q)ids=ids.filter(id=>{
+   const c=circleDef(id);
+   const keywords=[...c.name,...c.copy,c.tags,...c.items.flatMap(k=>[items[k][0],items[k][1],items[k][6]])];
+   return keywords.some(word=>normalize(word).includes(q));
+ });
+ const section=(title,content)=>'<section class="cSection"><h2>'+title+'</h2>'+content+'</section>';
+ if(!ids.length){
+   return '<div class="cNone">'+ico(q?'search':'people')+'<h2>'+(q?t('No matching circles','没有找到相关圈子'):t('No circles joined yet','还没有加入圈子'))+'</h2><p>'+(q?t('Try a series, character or item.','试试作品名、角色名或周边类型。'):t('Explore first. Your collection stays private.','先逛一逛，私人收藏不会公开。'))+'</p>'+btn('cl-discover',t('Browse all circles','看看全部圈子'),'secondary')+'</div>'
+ }
+ if(mine&&!q)return activeCircles(ids);
+ if(q||mine)return section(q?t('Search results','搜索结果'):t('My circles','我的同好圈'),'<div class="cList">'+ids.map(id=>circleLink(id)).join('')+'</div>');
+ const picked=ids.slice(0,2);
+ return section(t('For you','为你推荐'),'<div class="cFeatures">'+picked.map(id=>circleLink(id,'feature')).join('')+'</div>')+
+  section(t('More on campus','更多校园同好圈'),'<div class="cList">'+ids.slice(2).map(id=>circleLink(id)).join('')+'</div>');
+}
+function directory(){
+ const count=circleIds().filter(id=>belongs(s.camp,id)).length;
+ const label=t('Search by series, character or item','搜索作品、角色或周边');
+ return '<div class="cTitle"><h1 tabindex="-1">'+t('Circles','同好圈')+'</h1><span>'+ico('pin')+names()[s.camp]+'</span></div>'+
+ '<div class="cSearch">'+ico('search')+'<input type="search" enterkeyhint="search" autocapitalize="none" maxlength="56" id="circleQuery" value="'+esc(view.circleQuery||'')+'" placeholder="'+label+'" aria-label="'+label+'"></div>'+
+ '<div class="cFilters">'+btn('cl-all',t('Explore','发现'),'cFilter',false,'aria-pressed="'+!view.circleMine+'"')+btn('cl-mine',t('Joined','已加入')+' <span>'+count+'</span>','cFilter',false,'aria-pressed="'+!!view.circleMine+'"')+'</div>'+
+ '<div id="cResults" aria-live="polite">'+directoryResults()+'</div>';
+}
+app.addEventListener('input',e=>{
+ if(e.target.id!=='circleQuery'||step!==38)return;
+ view.circleQuery=e.target.value;
+ $('#cResults').innerHTML=directoryResults();
+});
+app.addEventListener('keydown',e=>{
+ if(e.target.id==='circleQuery'&&e.key==='Enter'&&!e.isComposing)e.target.blur()
+});
+function enterDirectory(){
+ view.circleQuery='';view.circleMine=false;view.room=null;view.topic='';view.outing='';go(38);
+}
+function circleSwitcher(){
+ const id=view.room.channel,order=suggestedForCampus().filter(k=>k!==id);
+ const jump=k=>btn('cl-switch-'+k,circleIcon(k)+'<span>'+circleName(k)+'</span>','cJump');
+ return '<div class="cSwitch"><div class="cRail">'+btn('cl-home',ico('cGrid')+t('All circles','全部圈子'),'cAll')+order.map(jump).join('')+'</div></div>';
+}
+function invitations(r){
+ const pick=suggestCircles(r).slice(0,3);
+ const current=roomID(r);if(!pick.includes(current))pick.unshift(current);
+ const options=pick.slice(0,3).map(id=>circleLink(id,'invite',r.camp)).join('');
+ return '<section class="cInvites"><div><h2>'+t('Keep in touch?','还想认识更多同好吗？')+'</h2>'+btn('cl-home',t('All circles','全部圈子')+ico('cGrid'),'cMore')+'</div><p>'+t('Preview a circle before joining. Your collection stays private.','先看看再决定是否加入，收藏不会自动分享。')+'</p><div class="cList">'+options+'</div></section>'
+}
+
+
+function activeCircles(ids){
+ const activities=[],drafts=[],saved=[];
+ for(const id of ids){
+  const b=s.boards.get(circleKey(s.camp,id));if(!b)continue;
+  const d=b.draft;
+  if(d.text||d.attachment||d.image)drafts.push(btn('cl-draft-'+id,circleIcon(id)+'<span class="cRowText"><b>'+circleName(id)+'</b><small>'+esc(d.text||t('Photo attached','已添加配图'))+'</small></span>'+ico('pencil'),'cRow cDraft'));
+  for(const e of clubEvents(id).filter(e=>b.going.has(e.id))){
+   const title=circleName(id)+' · '+names()[e.place.id];
+   activities.push({time:{card:0,noon:1,pm:2,sat:3,lens:4}[e.slot],html:btn('cl-attend-'+id+'-'+e.id,'<span class="clubCal cal1"><b>'+e.day+'</b><span>'+e.time+'</span></span><span class="clubEventText"><b>'+e.title+'</b><small>'+title+'</small></span>'+ico('day'),'clubEvent cAttend')})
+  }
+  if(b.stars.size)saved.push(btn('cl-saved-'+id,circleIcon(id)+'<span class="cRowText"><b>'+circleName(id)+'</b><small>'+t(b.stars.size+(b.stars.size===1?' saved post':' saved posts'),'已收藏 '+b.stars.size+' 条帖子')+'</small></span>'+ico('save'),'cRow'));
+ }
+ const block=(label,arr)=>arr.length?'<section class="cSection"><h2>'+label+'</h2><div class="cList">'+arr.join('')+'</div></section>':'';
+ const visiting=suggestedForCampus().filter(id=>!ids.includes(id)).slice(0,2);
+ return block(t('Upcoming events','已报名的活动'),activities.sort((a,b)=>a.time-b.time).map(a=>a.html))+
+ block(t('Continue writing','继续写草稿'),drafts)+block(t('Saved in circles','圈内收藏'),saved)+
+ block(t('My circles','我的同好圈'),ids.map(id=>circleLink(id)))+
+ (visiting.length&&ids.length<3?'<section class="cSection"><h2>'+t('You might also like','还可以逛逛')+'</h2><div class="cFeatures">'+visiting.map(id=>circleLink(id,'feature')).join('')+'</div></section>':'')
+}
+
+
 function complete(r,animate){
- const group=groupName(r),member=s.groups.has(groupId(r));
+
  const body=r.give==='pink'&&r.get==='arcaea'&&list(r.camp,r.series).wish.includes('miku')?t('The Arcaea card is yours. The Miku figure is still on your wish list.','Arcaea 交通卡已入藏。初音未来手办仍在你的心愿单中。'):r.give==='pin'&&r.get==='stand'?t('You kept one Pip badge. Luna is now in your collection and off your wish list.','你保留了一枚 Pip 徽章。Luna 立牌已入藏，心愿已移除。'):t('You traded '+itemName(r.give)+' for '+itemName(r.get)+'. Your other items stay on your lists.','你用 '+itemName(r.give)+' 换到了 '+itemName(r.get)+'。其余条目保留。');
  return heading(t('Exchange complete','交换已完成'),t('You and '+r.person+' confirmed the handover.','你和 '+r.person+' 均已确认交接。'),t('Demo confirmation','模拟确认'))+matchArt(r,animate,true)+
  hint(t('Collection updated','收藏已更新'),body,'good')+
- `<div class="plain"><h2>${member?t('Your circle','你的同好圈'):t('Stay in touch?','继续联系吗？')}</h2><p class="sub">${t('Share a find or join the club fair. Only members see your nickname. Your collection stays private.','来晒谷、投票或约社团节。昵称仅圈内可见，私人收藏不会自动分享。')}</p></div>`+
- foot(member?btn('circle',t('View fan circle','查看同好圈')):btn('join',t('Join '+group+' circle','加入 '+group+' 同好圈')),btn('private',member?t('View collection','查看收藏'):t('Skip and view collection','跳过，查看收藏'),'secondary'))
+ invitations(r)+foot(btn('private',s.groups.has(groupId(r))?t('View collection','查看收藏'):t('Skip and view collection','跳过，查看收藏'),'secondary'))
 }
 
-// A local circle belongs to one campus and series. Only the explicit post action shares an attachment.
+// Each interest has its own board on each campus. Only the explicit post action shares an attachment.
 Object.assign(icons,{
+ cGrid:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
  people:'<circle cx="9" cy="7.5" r="3.5"/><path d="M2 20v-1.5c0-3.3 3-5.5 7-5.5s7 2.2 7 5.5V20M16 4.5a3.5 3.5 0 0 1 0 6.3M18 14c2.6.9 4 2.6 4 5v1"/>',
  like:'<path d="M20.3 5.7a5.5 5.5 0 0 0-7.8 0l-.5.5-.5-.5a5.5 5.5 0 0 0-7.8 7.8L12 21l8.3-7.5a5.5 5.5 0 0 0 0-7.8Z"/>',
  reply:'<path d="M21 11a8 8 0 0 1-8 8H9l-5 3v-6a8 8 0 0 1-1-5 8 8 0 0 1 8-8h2a8 8 0 0 1 8 8ZM8 9.5h8M8 13h5"/>',
@@ -1177,72 +1425,146 @@ const clubBoard=()=>s.boards.get(clubKey());
 const blankPost=()=>({text:'',attachment:'',image:'',tag:'show',loading:false,failed:false});
 function emptyBoard(){return {mine:[],answers:new Map(),notes:new Map(),stars:new Set(),likes:new Set(),going:new Set(),poll:-1,seq:0,draft:blankPost(),paths:new Map()}}
 function forgetBoard(board){if(!board)return;discardPhoto(board.draft);board.mine.forEach(discardPhoto)}
-function enterClub(source,request=0,tab='feed'){
- view.room={camp:source.camp,series:source.series,request};
+function enterClub(source,request=0,tab='feed',channel=roomID(source)){
+ if(!circleIds().includes(channel))return;
+ view.room={camp:source.camp,series:source.series,request,channel};
  if(!s.boards.has(clubKey()))s.boards.set(clubKey(),emptyBoard());
  view.clubTab=tab;view.topic='';view.outing='';go(17)
 }
-const sameRoom=(r,q=view.room)=>r.camp===q.camp&&r.series===q.series;
-function clubTrade(){return s.requests.find(r=>r.status==='done'&&sameRoom(r)&&(!view.room.request||r.id===view.room.request))}
-const clubLabel=()=>view.room.series==='any'?t('Campus circle','校园同好圈'):names()[view.room.series]+t(' circle',' 同好圈');
+const sameRoom=(r,q=view.room)=>!!q&&r.camp===q.camp&&(r.channel?r.channel===q.channel:suggestCircles(r).slice(0,3).includes(q.channel));
+function clubTrade(){return s.requests.find(r=>r.status==='done'&&r.camp===view.room.camp&&
+ (view.room.request?r.id===view.room.request:roomID(r)===view.room.channel))}
+const clubLabel=()=>circleName(view.room.channel);
 const postTag=id=>({show:t('Shelf tour','晒谷'),ask:t('Advice','求助'),tips:t('Tips','收藏技巧'),vote:t('Poll','投票')})[id];
-const memberName=name=>clubJoined()?name:t('Student','同校同学');
+const memberName=name=>clubJoined()?name:t('Member ','圈友 ')+({Jo:'A',Mika:'B',Ren:'C',Emi:'D',Ray:'E',Kai:'F'}[name]||'G');
 function portrait(name){
  const who=memberName(name);
+ if(!clubJoined())return '<span aria-hidden="true" class="clubAvatar cGuest cGuest'+who.slice(-1)+'">'+who.slice(-1)+'</span>';
  const own=['Lin','Mika'].includes(who),face=own?img.peers:who==='Jo'?img.miku:who==='Ren'?img.pin:who==='Emi'?img.stand:'';
  return '<span aria-hidden="true" class="clubAvatar av'+(own?who:who==='Jo'?'Jo':'Plain')+'">'+(face?'<img alt="" src="'+face+'">':ico('people'))+'</span>';
 }
-function clubEvents(){
- return [
- {id:'fair',day:t('Sat','周六'),time:'14:00',end:'15:30',place:{id:'center'},spot:t('Anime club · Table 3','动漫社摊位 · 3 号桌'),photo:img.club,count:12,max:16,
- title:t('Campus club fair','校园社团节'),subtitle:t('One item, one story','带一件周边，讲一个故事'),
- lead:t('Bring your favourite piece or a photo. Pick a table by colour, then tell someone how you found it. You can also just look around.','带一件喜欢的周边或一张照片，按颜色选桌，和旁边的人讲讲是怎么收来的。只来逛逛也可以。'),
- next:t('14:00 · Meet under the club flag.','14:00 · 在动漫社旗帜下集合。'),last:t('14:30 · Show your shelf or swap display tips.','14:30 · 晒收藏，聊聊怎么布置展示架。')},
- {id:'lens',day:t('Sun','周日'),time:'10:30',end:'11:30',place:{id:'hall'},spot:t('Window seats · First floor','一楼靠窗长桌'),photo:img.desk,count:5,max:8,
- title:t('Figure photo walk','手办光影小组'),subtitle:t('A pocket-sized photo studio','小手办也能拍大片'),
- lead:t('Try a paper backdrop and soft window light. Bring a phone and one small figure. We have spare stands at the table.','一张背景纸加上一束窗边光，试试给手办拍张定妆照。带手机和小手办来就好，现场有备用支架。'),
- next:t('10:30 · Choose a backdrop.','10:30 · 挑选背景纸。'),last:t('10:50 · Compare two lighting angles.','10:50 · 试拍两个角度，比较光影。')},
- {id:'card',day:t('Wed','周三'),time:'16:00',end:'17:00',place:{id:'cafe'},spot:t('Long table by the entrance','入口旁的长桌'),photo:img.peers,count:7,max:10,
- title:t('Card sleeve workshop','交通卡卡套工坊'),subtitle:t('Make a frame for the artwork','给喜欢的卡面配个框'),
- lead:t('Try clear sleeves and colourful paper frames. Bring a print of the artwork or use a sample. Keep card numbers and barcodes covered.','试试透明卡套和不同颜色的纸框。可以带卡面打印图，也能使用现场样卡。请遮住卡号和条码。'),
- next:t('16:00 · Pick a sample card.','16:00 · 选一张样卡。'),last:t('16:20 · Cut a frame together.','16:20 · 一起裁剪卡框。')}
- ];
+// The content is deliberately local and authored for this bilingual prototype.
+const roomEvents={
+ cards:[
+ ['card','card','cafe','peers',7,10,'Card sleeve workshop|交通卡卡套工坊','Cut a paper frame without hiding the art.|裁一张不挡卡面的纸框。','Long table by the door|入口长桌','Try a clear sleeve on a sample card. Keep numbers covered.|用样卡试套透明卡套，记得遮好卡号。','Trim the frame and compare the corners.|修剪边框，看看四角有没有挡住图案。'],
+ ['fair','sat','center','club',12,16,'Campus club fair|校园社团节','One card, one city, one story.|一张卡，一座城，一个故事。','Anime club · Table 3|动漫社摊位 · 3 号桌','Bring a card photo or borrow a sample at the table.|带一张卡面照片，也可以现场借张样卡。','Pin a story to the map of cities.|把卡片的故事贴在城市地图上。']],
+ figures:[
+ ['lens','lens','hall','pink',5,8,'Figure photo walk|手办光影小组','A pocket studio beside the window.|把窗边变成迷你摄影棚。','Window seats · First floor|一楼靠窗长桌','Bring a phone and one figure. Try a folded white paper reflector.|带手机和一个手办，先折一张白纸当反光板。','Photograph the same detail from two angles.|从两个角度拍同一处小细节。'],
+ ['stage','pm','store','miku',4,10,'Build a tiny set|桌面造景课','A room made from a single sheet.|用一张纸搭个小房间。','Paper counter|纸品区长桌','Choose a background to match your figure.|选一张和手办配色相衬的背景纸。','Fold a seamless backdrop and take a portrait.|折出无缝背景，拍一张定妆照。']],
+ blue:[
+ ['card','card','store','azusa',6,12,'Panda sleeve workshop|熊猫卡套工坊','Leave room for the pandas on Azusa’s card.|给梓的小熊猫留出位置。','Art desk near the window|橱窗旁美术桌','Use our sample fronts to trace the panda and flower borders.|用现场的正面样卡描出熊猫和花边的位置。','Cut a window for each design and compare both.|开出两个不同的窗口，对照两款卡面。'],
+ ['album','sat','hall','misono',9,14,'Trinity photo album|圣三一合影日','Put Azusa and Mika in the same frame.|让梓和未花在同一个画框里见面。','Gallery entrance|展厅入口','Pick a print of your favourite character.|挑一张喜欢的角色样图。','Arrange a shared album page and photograph the result.|一起拼好一页相册，拍照留念。']],
+ arcaea:[
+ ['duet','pm','center','arcaea',8,12,'Arcaea doubles|双人同谱挑战','Play the same chart side by side.|两部手机，试同一张谱。','Games corner · Table 2|游戏角 2 号桌','Choose a chart and a comfortable speed. New players can watch.|选一张谱和适合自己的流速，新手也可以先围观。','Compare where you switch hands on the sky notes.|聊聊遇到天空键时在哪里换手。'],
+ ['cover','lens','library','peers',4,9,'From cover to card|曲绘到卡面','Compare two crops of the same artwork.|看同一幅曲绘的两种构图。','Atrium bench|中庭长椅','Use paper frames to try a tall and a wide crop.|用纸框试试横版与竖版构图。','Pick a frame that keeps both characters in view.|选出能保留两位角色的那一版。']],
+ miku:[
+ ['mint','sat','cafe','miku',11,16,'Miku colour café|初音色卡茶会','Find a shade to match those twin tails.|找最接近双马尾的那抹绿。','Back table by the plants|绿植旁长桌','Hold a colour swatch next to a figure or photo.|把色卡放在手办或照片旁对比。','Add a matching ribbon to a display card.|给展示卡配一条同色系缎带。'],
+ ['concert','noon','quad','club',16,24,'39-second chorus|39 秒应援练习','Learn one short section together.|一起学一小段应援动作。','East of the clock|钟楼东侧','Mark the beat together. No props needed.|先一起打节拍，无需自带道具。','Try the whole chorus with the group.|跟大家完整练一次副歌。']],
+ craft:[
+ ['bag','sat','store','desk',8,10,'Ita bag layout clinic|痛包排版小课','Mock up a layout before pinning.|先试排，再上针。','Stationery table|文具区桌旁','Trace the window of your bag on a sheet of paper.|用纸描好痛包的开窗轮廓。','Try a grid and a diagonal layout with paper badges.|用纸样试排网格和对角线阵。'],
+ ['stand','card','hall','stand',6,10,'Acrylic stand swap|立牌底座研究会','Find the right base for a narrow shelf.|给窄书架找个合适的底座。','Model table|模型桌','Bring the dimensions of one base and shelf.|带来一个底座和一层书架的尺寸。','Try two rows on the scale model.|在纸板模型上错位摆两排。']],
+ orbit:[
+ ['fair','sat','library','pin',14,18,'Orbit Pals meet|星球伙伴见面会','Give Pip and Luna a shared shelf.|给 Pip 和 Luna 拼一层展示架。','Atrium round table|中庭圆桌','Pick a Pip badge or Luna standee sample.|领取 Pip 徽章或 Luna 立牌样品。','Take a group photo of the finished shelf.|给搭好的展示架拍张全家福。'],
+ ['notes','noon','store','stand',3,8,'Luna postcards|月兔明信片桌','Send a little lunar mail.|一起写封月球来信。','Postcard rack|明信片架旁','Choose a postcard design.|选一款明信片。','Trade a short note with another fan.|和同好交换一句寄语。']],
+ sky:[
+ ['tower','lens','quad','club',5,10,'Sky Patrol walk|飞行徽章散步会','Frame an Aero pin against the sky.|以天空为背景拍 Aero 徽章。','Clock plaza steps|钟楼广场台阶','Pair up and choose a patch of sky.|两人一组，选一片天空。','Compare a silhouette and a bright enamel shot.|比较剪影和珐琅高光两种拍法。'],
+ ['ticket','pm','library','desk',7,12,'Ticket archive|纪念票整理会','Make a travel log for your ticket stubs.|给收藏的票根做本飞行日志。','Atrium desks|中庭长桌','Sort sample tickets by route and date.|按路线和日期整理样票。','Add captions without writing on the originals.|在独立纸签上写注释，保留原票。']],
+ custom:[
+ ['fair','sat','quad','club',3,12,'Collectors’ picnic|同好晒谷会','Bring the item that started it all.|带一件让自己入坑的周边。','Under the clock|钟楼下方','Choose a photo or a piece from your shelf.|选一张照片，或带一件收藏。','Tell the group how you found it.|跟同好聊聊当时怎么找到它的。'],
+ ['craft','pm','hall','desk',4,8,'Fan display table|同好陈列桌','Design a display together.|一起布置小展桌。','Lobby table|大厅长桌','Choose one colour and a table card.|选一种颜色和桌卡。','Group the pieces by colour and take a photo.|按色系陈列并拍照。']]
+};
+const localText=v=>t(...v.split('|'));
+function clubEvents(channel=view.room.channel){
+ const schedule={card:['Wed|周三','16:00','16:20','17:00'],sat:['Sat|周六','14:00','14:30','15:30'],pm:['Fri|周五','15:00','15:15','16:00'],lens:['Sun|周日','10:30','10:50','11:30'],noon:['Fri|周五','12:30','12:40','13:00']};
+ return (roomEvents[channel]||roomEvents.custom).map(([id,slot,place,photo,count,max,title,subtitle,spot,one,two])=>{
+   const [day,time,later,end]=schedule[slot];
+   return {id,slot,count,max,place:{id:place},photo:img[photo],art:photo,day:localText(day),time,end,title:localText(title),subtitle:localText(subtitle),spot:localText(spot),lead:localText(subtitle),next:time+' · '+localText(one),last:later+' · '+localText(two)}
+ })
 }
+
+
+// A post, a reply from another member, and a related outing. Never mirror a user's private list.
+const circleThreads={
+ cards:[
+ ['shelf','Mika','show','arcaea',25,1,'This Shanghai pass has two layouts. Which side would you display?|这张上海交通卡是横竖两种构图，你们会展示哪一面？','Ren','Landscape. Both characters fit next to my ticket stubs.|横版，正好跟票根放在一页里。'],
+ ['sleeve','Emi','tips','arcaea',16,0,'The opaque border hid the corners of my duo card. A clear sleeve shows the whole illustration.|双人卡的边角被实色卡套挡住了，换透明套就能看到完整的插画。','Jo','Could you bring that one on Wednesday?|周三能带来看看吗？'],
+ ['azusa','Ren','ask','azusa',11,0,'Is there a sleeve that leaves the pandas at the bottom visible?|有哪款卡套能露出底下整排小熊猫呀？','Emi','I use a side-loading one with no printed border.|我用侧开口的无印透明套。'],
+ ['misono','Emi','show','misono',14,1,'I filed my cards by city. Mika is the first one in the Shanghai section.|开始按城市整理了，上海篇的第一张是未花。','Mika','I’d love to see that page at the fair.|社团节想看看你的上海篇！']],
+ figures:[
+ ['shelf','Mika','show','pink',18,0,'I put the cat-ear figure on my top shelf. Can you spot the little black bag?|把猫耳手办放到了最上面一层，你们找到那只黑色小猫包了吗？','Jo','The pink sleeves make the bag pop!|粉色袖子一衬，猫包好显眼！'],
+ ['angle','Jo','ask','miku',12,0,'How do I keep the tiny console in focus without hiding Miku’s face?|怎么把小掌机拍清楚，又不挡住初音的脸？','Ren','Try lowering your phone to eye level by the window.|靠窗，把手机降到和眼睛齐平试试。'],
+ ['paper','Emi','tips','pink',23,1,'I curved the paper behind the figure. No more crease across the photo.|把背景纸弯成弧线，照片里就看不到那条折痕了。','Mika','I’ll try pale blue behind the pink coat.|想试试用浅蓝色衬粉色外套。'],
+ ['desk','Kai','show','miku',7,1,'A book under my phone finally got the camera level with the controller.|给手机垫了本书，镜头终于和手柄一样高了。','Jo','Such a good idea for a tiny desk.|小桌面也能用，这招好棒。']],
+ blue:[
+ ['azusa','Ren','ask','azusa',11,0,'My sleeve hides the pandas at the bottom of Azusa’s card. Any ideas?|卡套把白洲梓卡面下方的小熊猫挡住了，大家有什么推荐吗？','Emi','Try a clear sleeve. I can bring one to the workshop on Wednesday.|可以试试透明卡套。周三的工坊我带一个给你。'],
+ ['misono','Emi','tips','misono',14,0,'I tried a clear sleeve for Mika. All the pink flowers still show through.|未花这张换了透明套，边上的小花都能看清。','Ren','Thanks! I’ll bring Azusa so we can compare.|好耶，我带梓来一起对比。'],
+ ['shelf','Jo','show','azusa',31,1,'I just noticed the tiny panda on top of Azusa’s head. How many can you count?|才注意到梓头顶还有一只小熊猫，你们数出来几只？','Mika','Don’t miss the one in her arms!|怀里那只也要算哦！'],
+ ['pair','Kai','show','misono',9,1,'One empty space left beside Mika in my Trinity album. I’m saving it for Azusa.|圣三一相册里未花旁边留了个空位，等一张梓。','Jo','Let’s lay both cards out at the photo day.|合影日可以先试着摆在一起。']],
+ arcaea:[
+ ['shelf','Ren','show','arcaea',28,1,'I keep the horizontal side facing out. Hikari and Tairitsu look like they’re on a song jacket.|一直把横版朝外放，光和对立站在一起，像一张曲绘。','Mika','The vertical side looks great on a phone stand.|竖版摆在手机支架上也很好看。'],
+ ['sky','Kai','ask','',8,0,'Where do you switch hands when the arcs cross? I always lose the next note.|两条蛇交叉时大家在哪换手？我总会漏掉下一颗键。','Ren','I practise one hand first, then add the other.|我先单手记一下轨迹，再把另一只手加进来。'],
+ ['frame','Emi','tips','arcaea',17,1,'I made a navy paper mount so the white edges of the duo design stand out.|用深蓝色卡纸做了底衬，双人款的白边一下就显出来了。','Jo','Bring the paper frame to the atrium on Sunday!|周日把纸框带来中庭吧！'],
+ ['duo','Jo','ask','',13,0,'Anyone up for a low-speed warm-up before doubles on Friday?|周五双人挑战前，有人一起低速热个身吗？','Kai','Count me in. I’ll bring a second stand.|算我一个，我再带个支架。']],
+ miku:[
+ ['shelf','Emi','show','miku',39,0,'The little handheld on this Miku figure matches my mint controller almost perfectly.|这只初音手里的掌机，跟我的薄荷色手柄几乎同色。','Jo','Bring both to the café for our colour swatches!|茶会带来跟色卡一起比一比！'],
+ ['ribbon','Mika','ask','miku',15,0,'Mint or turquoise ribbon for a gaming Miku display? My desk lamp makes both look blue.|游戏初音的展示卡选薄荷绿还是青绿缎带？台灯下看着都偏蓝。','Emi','Try looking at them by a window first.|先放到窗边看一眼自然光下的颜色。'],
+ ['beat','Ren','tips','',12,1,'I memorised the first eight beats by tapping them on my pencil case between classes.|趁课间在笔袋上打节奏，终于记住前八拍了。','Kai','Can you show me before Friday’s practice?|周五练习前可以教教我吗？'],
+ ['stage','Jo','show','miku',21,1,'I folded a tiny concert ticket and put it next to the console. It’s seat 39, of course.|折了一张小小的演唱会票放在掌机旁边，座位号当然是 39。','Mika','That would make such a good photo prop.|下次拍照想借你的小道具！']],
+ craft:[
+ ['shelf','Emi','show','pin',22,0,'I laid out my badges on a paper copy of the bag window before pinning anything.|先照着痛包开窗剪张纸，在纸上排完吧唧再上针。','Ren','This saved me from redoing the corners.|这样边角就不用返工了。'],
+ ['base','Ren','ask','stand',13,1,'Two bases overlap on my narrow shelf. How would you fit a second row?|书架太窄，两个底座叠在一起了，第二排怎么放呀？','Jo','I put the back row on a little box.|我用小盒子把后排垫高了一点。'],
+ ['ribbon','Jo','tips','sticker',8,0,'A paper bow was just right for testing the size before I cut the ribbon.|先折纸蝴蝶结试尺寸，再剪缎带就不会浪费了。','Emi','I’ll bring some ribbon scraps on Saturday.|周六我带点剩下的缎带。'],
+ ['pocket','Mika','show','card',14,1,'A clear pocket lets me change the backdrop without sticking anything to the postcard.|做了个透明插袋，换背景的时候就不用往明信片上贴胶了。','Ren','Can we try one for a standee too?|可以给立牌也试一个吗？']],
+ orbit:[
+ ['shelf','Jo','show','pin',18,0,'One Pip badge for the bag and one for the shelf. Where do your spares go?|一枚 Pip 别在包上，一枚放进展示架。你们怎么安排重复款？','Emi','I trade extras for Luna. They look great together.|我会拿重复的去换 Luna，摆一起很可爱。'],
+ ['angle','Ren','ask','stand',12,0,'Does anyone know how to keep the clear standee base clean?|透明立牌的底座怎么保持干净呀？','Jo','I use a soft brush around the corners.|我用小软毛刷扫边角。'],
+ ['luna','Mika','show','lunaCard',27,1,'The silver foil turns violet under my reading light. Has anyone seen that on the postcard?|阅读灯下的烫银会变成紫色，明信片也会这样吗？','Emi','Mine is matte. Let’s compare on Friday.|我这张是哑光的，周五对比一下。'],
+ ['mail','Emi','tips','bookmark',10,1,'Luna’s bookmark is exactly the width of the note I tuck into a postcard sleeve.|Luna 书签刚好和我放进明信片套的小纸条一样宽。','Ren','I’ll bring a second design to the postcard table.|我带另一款去明信片桌。']],
+ sky:[
+ ['shelf','Ray','show','jet',15,0,'My Aero pin looks like a real plane when I hold it up against the sky.|把 Aero 徽章举到天空前，看起来像真的飞机。','Jo','Try the clock tower in the background next time.|下次试试把钟楼放在背景里。'],
+ ['gloss','Jo','ask','skycard',12,0,'How do you photograph a glossy cloud card without a bright reflection?|拍亮面云朵卡怎么避开反光？','Ray','Tilt it a few degrees beside a window.|在窗边稍微转一个角度。'],
+ ['stub','Mika','tips','jetcard',8,1,'I slipped a handwritten date behind each concert ticket. No ink on the original.|把手写日期夹在每张演唱会纪念票后面，不会在原票上留下笔迹。','Ren','I’ll try that with my first Aero ticket.|我也给第一张 Aero 票试试。'],
+ ['cloud','Emi','show','skyPin',19,1,'A Nimbus pin and a blue ticket together make a tiny departure board.|Nimbus 徽章和蓝色纪念票摆在一起，像迷你航班牌。','Ray','Save a place for Aero!|给 Aero 也留个位置！']],
+ custom:[
+ ['shelf','Jo','ask','',7,0,'Which item got you interested in this series?|大家是从哪件周边开始喜欢这部作品的？','Ren','My first one was a postcard from a friend.|我的第一件是朋友送的明信片。'],
+ ['display','Ren','tips','',5,1,'I kept the original backing cards to make a little title strip for each shelf.|我留了包装背卡，给展示架每一层做了个标题条。','Jo','Could you show us at the display table?|可以来陈列桌教教我们吗？'],
+ ['story','Emi','show','',4,0,'I brought a photo of my very first find for the next meetup.|准备了一张第一次收谷的照片，想带去下次聚会。','Mika','I’d love to hear that story.|好想听听当时的故事。']]
+};
+
+
+const circlePolls={
+ cards:['Which city should we feature at the club fair?|社团节想先看哪座城市的交通卡？','Shanghai|上海','Tokyo|东京','Hong Kong|香港',13,11,7],
+ figures:['What lighting should we try on Sunday?|周日一起试哪种光？','Window light|窗边光','Backlight|逆光','Desk lamp|台灯',11,6,5],
+ blue:['Which detail belongs on the album cover?|相册封面想用哪个小细节？','Pandas|小熊猫','Blossoms|粉色花边','Both|两个都要',19,16,12],
+ arcaea:['What shall we practise first on Friday?|周五先练哪一段？','Arc crossings|交叉蛇','Sky notes|天空键','Timing|节奏判定',8,14,6],
+ miku:['Which colour should frame our group photo?|应援合照的边框选哪种颜色？','Mint|薄荷绿','Turquoise|青碧色','Silver|银白色',9,15,4],
+ craft:['Which pin layout should we make a paper template for?|想要哪种吧唧阵的排版纸样？','Grid|方阵','Diagonal|斜排','Heart|爱心',13,5,16],
+ orbit:['Which pair should go in the display window?|橱窗里放哪一组？','Pip pair|双 Pip','Luna pair|双 Luna','One of each|猫兔组合',3,4,13],
+ sky:['Where should we take the next pin photo?|下一张徽章照去哪里拍？','Clock tower|钟楼','Arts hall|艺术馆','Library|图书馆',9,7,4],
+ custom:['What should we bring to the meetup?|下一次聚会带什么？','Figures|手办','Cards|卡片','Badges|徽章',3,2,1]
+};
+const roomPoll=()=>circlePolls[view.room.channel]||circlePolls.custom;
 function clubPosts(){
- const board=clubBoard(),r=clubTrade(),sky=view.room.series==='sky',orbit=view.room.series==='orbit';
- const joinedPair=r?.give==='pink'&&r?.get==='arcaea';
- const first=sky?'jet':orbit?'pin':'pink',alt=sky?'skycard':orbit?'stand':'miku';
- const rec=(id,who,tag,age,text,attachment,hearts,comments)=>({id,who,tag,age,text,attachment,hearts,comments});
- const posts=[
-  rec('shelf',joinedPair?r.person:'Mika','show',t('2 min','2 分钟前'),
-    sky?t('The enamel catches the light when I turn this pin. Where would you put it?','这枚徽章转个角度就会反光，大家会把它别在哪？'):
-    orbit?t('One Pip badge for my bag and one for the shelf. What does everyone do with a spare?','一枚 Pip 别在包上，一枚放进展示架。你们怎么安排重复款？'):
-    joinedPair?t('The figure from today’s trade is home! The little black cat bag might be my favourite detail.','今天换到的猫耳手办上架啦！最喜欢的居然是那只黑色小猫包。'):
-    t('I gave this little figure the top shelf. Can you spot the tiny black cat bag?','把猫耳手办放到了最上面一层。你们找到那只黑色小猫包了吗？'),first,18,
-    [['Jo',sky?t('I clip mine onto a fabric banner.','我会别在展示挂布上。'):orbit?t('I trade my spare for a different design.','我会拿重复的去换别的款。'):t('The pink sleeves make the black bag pop!','粉色袖子一衬，猫包好显眼！')],['Emi',t('Bring it to our table on Saturday!','周六带来社团摊位给我们看看吧！')]]),
-  rec('poll','Ren','vote',t('16 min','16 分钟前'),t('What should we put on the front table this Saturday?','周六摊位第一排摆什么？来选一个吧。'),'',9,[['Mika',t('A mix would look good too.','也可以试试混搭。')]]),
-  ...(!sky&&!orbit ? [
-   rec('azusa','Ren','ask',t('26 min','26 分钟前'),
-    t('My sleeve hides the pandas at the bottom of Azusa’s card. Any ideas?','卡套把白洲梓卡面下方的小熊猫挡住了，大家有什么推荐吗？'),'azusa',11,
-    [['Emi',t('Try a clear sleeve. I can bring one to the workshop on Wednesday.','可以试试透明卡套。周三的卡套工坊我带一个给你。')]]),
-   rec('misono','Emi','tips',t('30 min','30 分钟前'),
-    t('I used a clear sleeve for my Misono Mika card. You can still see every flower.','圣园未花这张我用了透明卡套，边上的小花都能看清。'),'misono',14,
-    [['Ren',t('I’ll try that for Azusa too. See you on Wednesday!','我的梓也试试这个，周三见！')]])
-  ]:[]),
-  rec('angle','Jo','ask',t('34 min','34 分钟前'),sky?t('How do you photograph glossy cards without reflections?','拍亮面卡片怎么避开反光？'):orbit?t('Does anyone know how to keep a clear standee base clean?','透明立牌底座怎么保持干净呀？'):t('The handheld is so tiny! Any tips for showing it without hiding Miku’s face?','初音手里的游戏机太小了。怎么才能把掌机和脸都拍清楚呀？'),alt,12,
-    [['Ren',sky?t('Try a window with a thin curtain.','试试隔着纱帘的窗边光。'):orbit?t('A soft brush works for the corners.','我用小软毛刷扫边角。'):t('Hold the camera at eye level. Let’s try it on Sunday.','镜头放在和眼睛齐平的位置，周日一起试试？')]]),
-  rec('sleeve','Emi','tips',t('1 hr','1 小时前'),t('I tested three frames for the duo card. A clear sleeve is the only one that shows both characters all the way to the corners.','给双人款交通卡试了三种边框，还是透明卡套最合适，两个角色都能完整露出来。'),'arcaea',24,
-    [['Jo',t('What size did you use?','你用了多大的卡套？')],['Emi',t('I’ll bring a sample on Wednesday.','我周三带个样品来。')]])
- ];
+ const board=clubBoard(),r=clubTrade(),key=view.room.channel,events=clubEvents();
+ const recs=circleThreads[key]||circleThreads.custom;
+ const times=['2 min|2 分钟前','24 min|24 分钟前','46 min|46 分钟前','1 hr|1 小时前'];
+ const posts=recs.map(([id,who,tag,attachment,hearts,outing,caption,reply,comment],j)=>{
+   const realStory=key==='figures'&&j===0&&r?.give==='pink'&&r?.get==='arcaea';
+   const text=realStory?t('The figure from today’s trade is home! The little black cat bag might be my favourite detail.','今天换到的猫耳手办上架啦！最喜欢的居然是那只黑色小猫包。'):localText(caption);
+   return {id,who:realStory?r.person:who,tag,attachment,hearts,event:events[outing].id,text,comments:[[reply,localText(comment)]],age:localText(times[j])}
+ });
+ posts.splice(1,0,{id:'poll',who:posts[0].who==='Ren'?'Mika':'Ren',tag:'vote',age:t('16 min','16 分钟前'),attachment:'',text:localText(roomPoll()[0]),comments:[],hearts:6,event:events[['blue','cards'].includes(key)?1:0].id});
  return [...board.mine.map(x=>({...x,who:'Lin',hearts:0,age:t('Just now','刚刚'),comments:[],mine:true})),...posts];
 }
+
+
 function clubTopic(id=view.topic){return clubPosts().find(p=>p.id===id)}
 function clubReplies(p){return [...p.comments,...(clubBoard().answers.get(p.id)||[]).map(text=>['Lin',text])]}
 function clubPoll(){
- const b=clubBoard(),i=b.poll,total=31+(i>=0?1:0);
- const labels=[t('Figures','手办'),t('Transit cards','交通卡'),t('Badges','徽章')];
+ const b=clubBoard(),i=b.poll,poll=roomPoll(),base=poll.slice(4);
+ const labels=poll.slice(1,4).map(localText),total=base.reduce((sum,value)=>sum+value,0)+Number(i>=0);
  return '<div class="clubPoll">'+labels.map((label,j)=>{
-  const n=[13,11,7][j]+(i===j?1:0);
+  const n=base[j]+(i===j?1:0);
   return btn('cl-vote-'+j,'<span style="width:'+Math.round(n/total*100)+'%"></span><strong>'+(i===j?ico('check'):'')+label+'</strong><b>'+n+'</b>','clubVote',false,'aria-pressed="'+(i===j)+'"')
  }).join('')+'<small>'+total+t(' votes · ',' 人参与 · ')+(i<0?t('Pick one','单选'):t('Tap again to undo','再次点击可撤回'))+'</small></div>';
 }
@@ -1263,7 +1585,7 @@ function clubCard(p,detail=false){
   toggle('like',heart,heart?t('Unlike','取消点赞'):t('Like','点赞'),p.hearts+Number(heart))+
   btn(detail?'cl-type':'cl-read-'+p.id,ico('reply')+replies.length,'clubReact',false,'aria-label="'+t('Comments','评论')+'"')+
   toggle('save',star,star?t('Unsave post','取消收藏帖子'):t('Save post','收藏帖子'),star?t('Saved','已收藏'):t('Save','收藏'))+'</div>';
- const related={shelf:'fair',poll:'fair',angle:'lens',sleeve:'card',azusa:'card',misono:'card'}[p.id];
+ const related=p.event;
  const activity=related&&clubEvents().find(e=>e.id===related);
  const extra=detail?(p.mine?btn('cl-remove',t('Delete my post','删除我的帖子'),'link danger'):activity?btn('cl-event-'+activity.id,ico('day')+t('Related event','相关活动')+' · '+activity.title+'  ›','clubRelated'):''):'';
  return '<article class="clubCard" data-post="'+p.id+'">'+author+main+(p.tag==='vote'?clubPoll():'')+row+extra+'</article>';
@@ -1271,7 +1593,7 @@ function clubCard(p,detail=false){
 function clubBanner(e){
  const on=clubBoard().going.has(e.id);
  const inside='<img src="'+e.photo+'" alt=""><span class="clubBannerWords"><small>'+ico('day')+e.day+' '+e.time+'</small><b>'+e.title+'</b><span>'+names()[e.place.id]+'</span></span><span class="clubGo">'+(on?ico('check'):ico('right'))+'</span>';
- return btn('cl-event-'+e.id,inside,'clubBanner');
+ return btn('cl-event-'+e.id,inside,'clubBanner art-'+e.art);
 }
 function eventRow(e,i){
  const on=clubBoard().going.has(e.id);
@@ -1288,7 +1610,7 @@ function clubMine(){
 }
 function circle(){
  const b=clubBoard(),joined=clubJoined(),tab=view.clubTab,trade=clubTrade(),events=clubEvents();
- const total=(view.room.series==='any'?86:view.room.series==='sky'?32:24)+(view.room.camp==='east'?0:5)+(joined?1:0);
+ const total=circleCount(view.room.camp,view.room.channel);
  const header=`<div class="clubHeading"><div><h1 tabindex="-1">${clubLabel()}</h1>
  <div class="clubMeta"><span class="clubFaces">${joined?['Mika','Jo','Ren'].map(portrait).join(''):ico('people')}</span>${names()[view.room.camp]} · ${total}${t(' members',' 位同好')}</div></div>
  ${btn(joined?'cl-status':'cl-join',ico(joined?'check':'plus')+(joined?t('Joined','已加入'):t('Join','加入')),joined?'clubJoined':'clubJoin',false,joined?'aria-label="'+t('Joined. Manage membership','已加入，管理圈子')+'"':'')}</div>`;
@@ -1298,7 +1620,7 @@ function circle(){
  const tail='<div class="clubTail"><small>'+ico('lock')+t('Local demo. Only what you post is shared here.','仅作本机演示，只有主动发布的内容会展示在圈内。')+'</small>'+
   (trade?btn('collection',t('View collection','查看交换后的收藏'),'secondary'):'')+
   (joined?btn('leave',t('Leave circle','退出同好圈'),'link danger'):btn('cl-join',t('Join as Lin','以 Lin 的昵称加入'),'secondary'))+'</div>';
- return header+(tab==='feed'?clubBanner(events[0]):'')+tabs+section+tail;
+ return header+circleSwitcher()+(tab==='feed'?clubBanner(events[0]):'')+tabs+section+tail;
 }
 function clubThread(){
  const p=clubTopic(),b=clubBoard(),entries=clubReplies(p),written=b.notes.get(p.id)||'';
@@ -1311,7 +1633,8 @@ function clubThread(){
 
 function clubComposer(){
  const b=clubBoard(),d=b.draft;
- const attachments=[...new Set([...s.requests.filter(q=>q.status==='done'&&sameRoom(q)).map(q=>q.get),...list(view.room.camp,view.room.series).offer,...list(view.room.camp,view.room.series).wish,...(master[view.room.series]||[]),...photos,...Object.keys(s.extra).filter(id=>s.extra[id].series===view.room.series)])];
+ const scoped=Object.entries(s.lists).filter(([k])=>k.startsWith(view.room.camp+'-')).flatMap(([,v])=>[...v.offer,...v.wish]);
+ const attachments=[...new Set([...s.requests.filter(q=>q.status==='done'&&sameRoom(q)).map(q=>q.get),...circleDef(view.room.channel).items,...scoped,...photos,...master.orbit,...master.sky,...Object.keys(s.extra)])];
  const tags=['show','ask','tips'].map(k=>btn('cl-tag-'+k,postTag(k),'',false,'aria-pressed="'+(k===d.tag)+'"')).join('');
  const options='<option value="">'+t('Text only','仅文字')+'</option>'+attachments.map(id=>'<option value="'+id+'" '+(id===d.attachment?'selected':'')+'>'+itemName(id)+'</option>').join('');
  const attached=d.image?'<img class="clubPreview" alt="'+t('Photo preview','预览图片')+'" src="'+d.image+'">':d.attachment?imageFor(d.attachment):'';
@@ -1329,8 +1652,8 @@ function clubComposer(){
 function clubEventPage(){
  const e=clubEvents().find(ev=>ev.id===view.outing),on=clubBoard().going.has(e.id),count=e.count+Number(on);
  return heading(e.title,e.subtitle,names()[view.room.camp])+
- '<img class="clubWide" alt="" src="'+e.photo+'"><div class="clubWhen"><b>'+ico('day')+e.day+' '+e.time+' – '+e.end+'</b><b>'+ico('pin')+names()[e.place.id]+'</b><small>'+e.spot+'</small></div>'+
- '<p class="clubInfo">'+e.lead+'</p><div class="clubProgram"><p>'+e.next+'</p><p>'+e.last+'</p></div>'+
+ '<img class="clubWide art-'+e.art+'" alt="" src="'+e.photo+'"><div class="clubWhen"><b>'+ico('day')+e.day+' '+e.time+' – '+e.end+'</b><b>'+ico('pin')+names()[e.place.id]+'</b><small>'+e.spot+'</small></div>'+
+ '<div class="clubProgram"><p>'+e.next+'</p><p>'+e.last+'</p></div>'+
  '<div class="clubSeats" role="status" aria-live="polite"><div><b>'+count+' / '+e.max+t(' going',' 人已报名')+'</b><span>'+(on?ico('check')+t('On your list','已加入我的活动'):t((e.max-count)+' spots left','剩 '+(e.max-count)+' 个名额'))+'</span></div><progress aria-label="'+t('Attendance','已报名人数')+'" value="'+count+'" max="'+e.max+'"></progress></div>'+
  '<p class="brief">'+(on?t('Your spot is saved for this demo. Find it in Mine.','本次演示已留位，可在「我的」查看。'):t('Practice event. No real reservation.','模拟校园活动，不会实际预约。'))+'</p>'+
  foot(on?'':btn('cl-rsvp',t('Count me in','报名参加')),btn('cl-route',ico('nav')+t('Walk to the venue','导航到活动地点'),on?'primary':'secondary'),on?btn('cl-cancel',t('Cancel my spot','取消报名'),'link danger'):'');
@@ -1384,19 +1707,46 @@ function showClubPage(n){
 }
 function clubAction(a){
  if(a==='cl-home'){
-  if(clubStep(step)){
-   if(step===17){window.scrollTo(0,0);return}
-   const idx=priorScreen(17,view);
-   if(idx!==-1){collapseTo(idx);return}
-   go(17);return
+  if(step===38){view.circleQuery='';view.circleMine=false;render();window.scrollTo(0,0);return}
+  const index=findBack(38);
+  if(index!==-1){
+    if(clubStep(step)){collapseTo(index);return}
+    // Let remember() discard a duplicate parent without adding another copy.
+    const prior=visits[index];view.circleQuery=prior.v.circleQuery||'';view.circleMine=!!prior.v.circleMine;
+    view.room=null;view.topic='';view.outing='';go(38);return
   }
-  const last=s.requests.find(x=>x.status==='done'&&sameRoom(x,s));
-  enterClub(s,last?.id||0);return;
+  if(clubStep(step))while(visits.length&&clubStep(visits.at(-1).n))visits.pop();
+  enterDirectory();return
+ }
+ if(step===38){
+   if(a==='cl-all'||a==='cl-mine'||a==='cl-discover'){
+     view.circleMine=a==='cl-mine';view.circleQuery='';render();window.scrollTo(0,0);return
+   }
+   if(/^cl-(draft|attend|saved)-/.test(a)){
+     const [,intent,channel,eventID]=a.split('-');
+     if(!belongs(s.camp,channel))return;
+     enterClub(s,0,intent==='attend'?'events':'mine',channel);
+     if(intent==='draft')clubAction('cl-new');
+     if(intent==='attend')clubAction('cl-event-'+eventID);
+     return
+   }
+   if(a.startsWith('cl-open-'))enterClub(s,0,'feed',a.slice(8));
+   return
+ }
+ if(step===16&&a.startsWith('cl-invite-')){
+   const r=current(),choice=a.slice(10);
+   if(r?.status==='done'&&circleIds().includes(choice))enterClub(r,r.id,'feed',choice);
+   return
  }
  if(!clubStep(step))return;
+ if(a.startsWith('cl-switch-')&&step===17){
+   enterClub(s,0,'feed',a.slice(10));return
+ }
+
+
  const b=clubBoard(),d=b.draft,id=a.split('-').slice(2).join('-'),r=clubTrade();
  if(a==='cl-join'||a.startsWith('cl-accept-')){
-  s.groups.add(clubKey());render();
+  s.groups.add(clubKey());if(view.room.request&&r)r.chosenCircle=view.room.channel;render();
   if(a.startsWith('cl-accept-')){const follow=a.slice(10);if(follow){clubAction('cl-'+follow);return}}
   clubToast(t('Joined as Lin','已用 Lin 的昵称入圈'));return
  }
@@ -1412,9 +1762,9 @@ function clubAction(a){
  if(a.startsWith('cl-tab-')&&id!=='new'){
   view.clubTab=id;render();window.scrollTo(0,0);return
  }
- if(a.startsWith('cl-read-')){view.topic=id;go(32);return}
+ if(a.startsWith('cl-read-')){if(!clubTopic(id))return;view.topic=id;go(32);return}
  if(a.startsWith('cl-zoom-')){clubZoom(clubTopic(id));return}
- if(a.startsWith('cl-event-')){view.outing=id;go(34);return}
+ if(a.startsWith('cl-event-')){if(!clubEvents().some(e=>e.id===id))return;view.outing=id;go(34);return}
  if(a==='cl-route'){
   const path=b.paths.get(view.outing);view.start=path?.start||'south';view.walk=path?.walk||0;go(35);return
  }
@@ -1491,7 +1841,7 @@ function after(r){
  '<div class="recap">'+item(r.get,t('Added after exchange','交换后新增'),itemName(r.get))+
  item(r.give,spare?t('One duplicate traded','已换出一枚重复款'):t('Given to ','已交给 ')+r.person,spare?t('1 Pip badge kept','保留一枚 Pip 徽章'):itemName(r.give))+(remaining.length?item(remaining[0],t('Still on my wish list','仍在心愿单里'),itemName(remaining[0])+(remaining.length>1?' +'+(remaining.length-1):'')):'')+'</div>'+
  hint(t('Private collection','私人收藏'),t('Only you can see your items. The completed trade stays in your request list.','只有自己能看到藏品，完成的交换仍会保留在请求列表。'),'good')+
- '<p>'+ (member?t('You joined the '+groupName(r)+' circle.','你已加入 '+groupName(r)+' 同好圈。'):t('You skipped the circle. Your nickname stays private.','你未加入同好圈，昵称不公开。'))+'</p>'+
+ '<p>'+ (member?t('You joined the '+groupName(r)+' circle.','你已加入 '+groupName(r)+' 同好圈。'):t('Your trade stays private. Joining a circle is optional.','交换记录仅自己可见，可以随时选择加入同好圈。'))+'</p>'+
  foot(btn('shelf',t('Back to my lists','返回我的清单')),member?btn('circle',t('View fan circle','查看同好圈'),'secondary'):btn('again',t('Review invitation','查看邀请'),'secondary'));
 }
 
@@ -1630,6 +1980,7 @@ function render(enter=false,celebrate=false){
  switch(step){
  case 36:html=ownItemPage();break;
  case 37:html=peerView(r);break;
+ case 38:html=directory();break;
  case 41:case 42:case 43:case 44:case 45:case 46:case 47:html=joCut();break;
  case 1:compact=false;html=intro();break;
  case 2:compact=false;html=home();break;
@@ -1981,7 +2332,7 @@ function seedParents(){
  if(step===1||step===2||step>=41||visits.length)return;
  const end=snapshot(),parents=[2];
  if(clubStep(step)){
-   if(view.room?.request && clubTrade())parents.push(23,16);
+   if(view.room?.request && clubTrade())parents.push(23,16);else parents.push(38);
    if(step!==17)parents.push(17);
    if(step===35)parents.push(34);
  }else if(step!==23&&requestPages.includes(step)){
@@ -1999,6 +2350,7 @@ function seedParents(){
  for(const n of parents){
    const v={...end.v,filter:lastFilter};
    if(n===16&&clubStep(step))v.current=view.room.request;
+   if(n===38){v.room=null;v.circleQuery='';v.circleMine=false}
    const z={...end,n,v,scroll:0};
    if(backValid(z))visits.push(z)
  }
@@ -2074,8 +2426,9 @@ function backOne(){
    go(13);return true
  }
  if(step===37){go(11);return true}
+ if(step===38){go(2);return true}
  if(clubStep(step)&&step!==17){go(17);return true}
- if(step===17){const q=clubTrade();if(q&&view.room.request){view.current=q.id;go(16)}else go(2);return true}
+ if(step===17){const q=clubTrade();if(q&&view.room.request){view.current=q.id;go(16)}else enterDirectory();return true}
  if(step===18){go(16);return true}
  if(step===10||step===9){go(step-1);return true}
  if([4,7,8,19,31].includes(step)){updateShelf();return true}
@@ -2121,10 +2474,6 @@ function remember(old,a){
    return;
  }
  if(a==='cl-publish'||a==='cl-delete'||a==='cl-discard'||a==='cl-next'&&old.n!==step||a==='cl-home'&&clubStep(old.n))return;
- if(a==='cl-home'){
-   const i=visits.findLastIndex ? visits.findLastIndex(z=>z.n===17&&z.v.room&&sameRoom(z.v.room)&&backValid(z)) : findBack(17);
-   if(i>=0&&sameRoom(visits[i].v.room)){collapseTo(i);return}
- }
  if(a==='cl-exit'){
    const i=priorScreen(step,view);if(i>=0)visits.length=i;
    return
@@ -2184,7 +2533,7 @@ function topBar(){
  const root=atStart(),peer=step>=41||step===37;
  const canBack=!root;
  const left=canBack?btn('goBack',ico('back')+t('Back','返回'),'back'):'<span class="logo"><span class="mark" aria-hidden="true">G</span>谷友集</span>';
- const info=clubStep(step)?(step===17?t('Campus community','校园社区'):step===35?t('Event route','活动路线'):t('Fan circle','同好圈')):step===1?t('Campus','校园'):step===2?ctx():peer?step===37?esc(current().person)+t('’s phone',' 的手机'):(view.mika?'Mika':'Jo')+t('’s phone',' 的手机'):
+ const info=step===38?t('Campus community','校园社区'):clubStep(step)?(step===17?t('Campus community','校园社区'):step===35?t('Event route','活动路线'):t('Fan circle','同好圈')):step===1?t('Campus','校园'):step===2?ctx():peer?step===37?esc(current().person)+t('’s phone',' 的手机'):(view.mika?'Mika':'Jo')+t('’s phone',' 的手机'):
  [4,7,36].includes(step)?t('My lists','我的清单'):[12,13,24,25].includes(step)?t('Meetup','约见'):[14,15,16,17,18].includes(step)?t('Exchange','交接'):[11,20,23,26,27,28].includes(step)?t('Requests','请求'):t('My collection','我的收藏');
  const right=step===2?btn('prefs',ico('tune')+t('Campus','校园设置'),'textPref'):'<small>'+info+'</small>';
  return '<header>'+left+right+'</header>';
@@ -2194,11 +2543,11 @@ function paintDock(){
  menu.hidden=hidden;
  document.body.classList.toggle('withDock',!hidden);
  if(hidden){menu.innerHTML='';return}
- const currentTab=clubStep(step)?17:step===2?2:(requestPages.includes(step)||step===23)?23:3;
+ const currentTab=clubStep(step)||step===38?17:step===2?2:(requestPages.includes(step)||step===23)?23:3;
  const pending=s.requests.filter(r=>r.status==='incoming').length;
  const tab=(n,a,ic,label)=>btn(a,ico(ic)+'<span>'+label+'</span>'+(n===23&&pending?'<span class="countDot" aria-label="'+pending+t(' new',' 条待回复')+'">'+pending+'</span>':''),'dockTab',false,(currentTab===n?'aria-current="page"':''));
  menu.setAttribute('aria-label',t('Main navigation','主导航'));
- menu.innerHTML=tab(2,'home','house',t('Home','首页'))+tab(3,'shelf','cards',t('My lists','清单'))+tab(23,'inbox','mail',t('Requests','请求'))+tab(17,'cl-home','people',t('Circle','同好圈'));
+ menu.innerHTML=tab(2,'home','house',t('Home','首页'))+tab(3,'shelf','cards',t('My lists','清单'))+tab(23,'inbox','mail',t('Requests','请求'))+tab(17,'cl-home','people',t('Circles','同好圈'));
 }
 const dock=document.createElement('div');dock.id='dock';dock.setAttribute('role','navigation');app.after(dock);
 dock.addEventListener('click',e=>{
@@ -2270,16 +2619,17 @@ function createCue(id){
  act('finish');
  if(id==='club')act('join');
 }
-const sceneIDs=['swap','blue-cards','blue-circle','find-card','two-wishes','handshake','card-sent','card-reply','card-inbox','card-plan','card-map','card-booking','card-route','card-check','card-wait','card-finish','card-after','card-club','card-request','card-pick','card-fair','card-share','card-chat','mika-answer','mika-plan','mika-check','card-home'];
+const sceneIDs=['circles','swap','blue-cards','blue-circle','find-card','two-wishes','handshake','card-sent','card-reply','card-inbox','card-plan','card-map','card-booking','card-route','card-check','card-wait','card-finish','card-after','card-club','card-request','card-pick','card-fair','card-share','card-chat','mika-answer','mika-plan','mika-check','card-home'];
 function createScene(id,campus='east'){
  resetState();s.camp=s.draftCamp=campus;s.series=s.draftSeries='any';
  if(id==='card-home'){go(2);return}
+ if(id==='circles'){enterDirectory();return}
  if(id==='blue-cards'){
   const l=list();l.offer=['azusa'];l.wish=['misono'];
   view.pair=matches()[0];go(9);return
  }
  if(id==='blue-circle'){
-  enterClub(s,0);act('cl-read-azusa');return
+  enterClub(s,0,'feed','blue');act('cl-read-azusa');return
  }
  if(id==='find-card'){openEditor('offer');return}
  const l=list();l.offer=['pink'];
@@ -2308,7 +2658,7 @@ function createScene(id,campus='east'){
  act('finish');
  if(id==='card-after')act('private');
  if(['card-club','card-fair','card-share','card-chat'].includes(id)){
-   act('join');
+   r.chosenCircle=id==='card-chat'?'figures':'cards';act('join');
    if(id==='card-fair'){view.clubTab='events';act('cl-event-fair')}
    if(id==='card-share')act('cl-new');
    if(id==='card-chat')act('cl-read-shelf');
@@ -2337,7 +2687,8 @@ function sceneMenu(){
  ${sceneOpt('card-check','Inspect and trade','当面验物和交接')}
  ${sceneOpt('card-wait','Wait for confirmation','等待另一方确认')}
  ${sceneOpt('card-after','View collection','交换后的收藏')}
- ${sceneOpt('card-club','Campus fan circle','校园同好圈')}
+ ${sceneOpt('circles','Explore all circles','发现全部同好圈')}
+ ${sceneOpt('card-club','Transit card circle','交通卡收藏圈')}
  ${sceneOpt('card-fair','Club fair & route','社团节报名和路线')}
  ${sceneOpt('card-share','Share an item','发帖晒谷')}
  ${sceneOpt('card-chat','Reply to Mika','回复 Mika 的动态')}
@@ -2390,7 +2741,6 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
     if (window.guMateResumeWalk || !document.querySelector('#app') || typeof current !== 'function') return;
     if (channel) document.documentElement.classList.add('gmIOS');
     const safePlaces = new Set(['library','center','cafe','hall','quad','store']);
-    const allowed = new Set(['booked','handover','waiting']);
     const eventTimes = {fair:'sat',lens:'lens',card:'card'};
     const muted = new WeakMap();
     let enabled = null, serial = 0, live = null, walk = null;
@@ -2410,15 +2760,12 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
     }
     function readTrip() {
         const event = step === 35;
-        if (!event && ![13,14,15,16,25].includes(step)) return null;
+        if (!onRoute()) return null;
         const r = event ? clubEvents().find(e => e.id === view.outing) : current();
-        if (!r?.place || (!event && !allowed.has(r.status) && !(step===16 && r.status==='done'))) return null;
-        const slot = event ? eventTimes[r.id] : r.time;
+        if (!r?.place || (!event && r.status!=='booked')) return null;
+        const slot = event ? r.slot || eventTimes[r.id] : r.time;
         if (!slot) return null;
-        const state = {zh,event,slot,place:safePlaces.has(r.place.id) ? r.place.id : 'custom',
-            phase:step===16 ? 'completed' : step===15 ? 'waiting' :
-                step===14 ? (r.handed ? 'confirm' : r.checked ? 'handoff' : 'check') :
-                r.arrived ? 'arrived' : 'booked'};
+        const state = {zh,event,slot,place:safePlaces.has(r.place.id) ? r.place.id : 'custom',phase:'walking'};
         const board = event ? clubBoard() : null;
         return {state,owner:s,request:event ? null : r,place:r.place,board,eventID:event ? r.id : null,
                 group:event ? clubKey() : null,booked:board?.going.has(r.id),screen:snapshot()};
@@ -2431,8 +2778,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         if (s !== a.owner) return true;
         if (a.request) {
             if (!s.requests.includes(a.request)) return true;
-            if (a.request.status==='done') return step!==16 || current()!==a.request;
-            return !allowed.has(a.request.status);
+            return a.request.status!=='booked' || a.request.place!==a.place;
         }
         if (s.boards.get(a.group) !== a.board) return true;
         if (s.camp !== a.screen.camp || s.series !== a.screen.series) return true;
@@ -2445,7 +2791,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         send('start',live.key,live.state);
     }
     function start(a) {
-        if (!a || a.state.phase==='completed') return;
+        if (!a?.state?.plan || a.state.phase!=='walking') return;
         stop();
         live = {...a,key:++serial,published:false,suppressed:false};
         publish();
@@ -2467,7 +2813,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         const plan = {start,pause:paused ? start : null,legs};
         walk = {...a,pts,gate:view.start,plan,duration:legs.reduce((sum,l)=>sum+l.duration,0)};
         if (a.request) a.request.arrived = false;
-        if (!distance) plan.start -= walk.duration;
+        if (!distance) { plan.pause=null; plan.start -= walk.duration }
     }
     function progress(w) {
         const {start,pause,legs} = w.plan;
@@ -2478,7 +2824,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
             if (elapsed < boundary) {
                 const fraction=(elapsed-offset)/leg.duration;
                 const meters=legs.slice(i+1).reduce((sum,l)=>sum+l.meters,0)+Math.round(leg.meters*(1-fraction));
-                return {i,fraction,meters:Math.max(1,meters),remaining:w.duration-elapsed,until:boundary-elapsed};
+                return {i,fraction,meters:Math.max(1,meters),toTurn:Math.max(1,Math.round(leg.meters*(1-fraction))),remaining:w.duration-elapsed,until:boundary-elapsed};
             }
             offset=boundary;
         }
@@ -2618,7 +2964,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         if (walk && (same(here,walk) || !here)) {
             return {...walk, state:{...walk.state,zh,phase:'walking',plan:walk.plan}};
         }
-        return here;
+        return null;
     }
     // The top row takes the same space as the ordinary toolbar. It remains
     // available on every tab, even without permission to display system UI.
@@ -2633,8 +2979,20 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
     const glyph = status.querySelector('i'), title = status.querySelector('b'), tail = status.querySelector('em');
     let statusTimer = 0, sheet = null;
     const set = (node,value) => { if (node.textContent !== value) node.textContent=value };
-    const slotLabel = x => names()[x.slot] || (x.slot==='card' ? t('Wed 16:00','周三 16:00') : t('Sun 10:30','周日 10:30'));
     const placeLabel = x => names()[x.place] || t('Chosen spot','自选地点');
+    function turnCue(plan,p) {
+        const headings=['north','east','south','west'], current=plan.legs[p.i].direction, next=plan.legs[p.i+1]?.direction;
+        const turn=(headings.indexOf(next)-headings.indexOf(current)+4)%4;
+        const meters=t(p.toTurn+' m',p.toTurn+' 米');
+        if (!next) return [t('Arrive in ','')+meters+t('','后到达'), 'pin'];
+        if (turn===1) return [t('Right in ','')+meters+t('','后右转'),'gmRight'];
+        if (turn===3) return [t('Left in ','')+meters+t('','后左转'),'gmLeft'];
+        if (turn===2) return [t('Turn back in ','')+meters+t('','后掉头'),'gmTurn'];
+        return [t('Ahead ','直行 ')+meters, 'up'];
+    }
+    icons.gmLeft='<path d="M18 21v-9a5 5 0 0 0-5-5H4M9 2 4 7l5 5"/>';
+    icons.gmRight='<path d="M6 21v-9a5 5 0 0 1 5-5h9M15 2l5 5-5 5"/>';
+    icons.gmTurn='<path d="M18 21V9a6 6 0 0 0-12 0v8m-4-4 4 4 4-4"/>';
     function display(a,position) {
         const x=a.state, where=placeLabel(x);
         if (x.phase==='walking' && same(walk,a)) {
@@ -2644,21 +3002,12 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
                 const arrow = {north:'up',south:'down',west:'left',east:'right'}[walk.plan.legs[p.i].direction];
                 const label = t(p.meters+' m',p.meters+' 米'), time='0:'+String(Math.ceil(p.remaining/1000)).padStart(2,'0');
                 const direction = {up:t('North','向北'),down:t('South','向南'),left:t('West','向西'),right:t('East','向东')}[arrow];
-                return [paused?'clock':arrow,paused?t('Paused','已暂停'):label,time,
-                    [paused?t('Paused','已暂停'):direction,where,label,time].join(' · '),paused?'hold':'walk',1-p.remaining/walk.duration];
+                const [cue,symbol]=turnCue(walk.plan,p);
+                return [paused?'clock':symbol,paused?t('Paused','已暂停'):cue,time,
+                    [paused?t('Paused','已暂停'):direction,cue,where,label,time].join(' · '),paused?'hold':'walk',1-p.remaining/walk.duration];
             }
         }
-        const info = {
-            booked:['clock',t('Meetup','预约'),slotLabel(x),'hold'],
-            arrived:['pin',t('Arrived','已抵达'),'','done'],
-            check:['search',t('Check items','核对物品'),'0/2','hold'],
-            handoff:['swap',t('Hand over','交接物品'),'1/2','hold'],
-            confirm:['check',t('Confirm','确认交换'),'2/2','hold'],
-            waiting:['clock',t('Awaiting partner','等对方确认'),'','hold'],
-            completed:['check',t('Trade complete','交换完成'),'','done']
-        };
-        const [icon,label,extra,tone]=info[x.phase] || info.arrived;
-        return [icon,label,extra,[label,where,slotLabel(x)].join(' · '),tone,1];
+        return ['pin',where,'',where,'done',1];
     }
     function paintStatus(position) {
         clearTimeout(statusTimer);
@@ -2673,8 +3022,8 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         const a11y=t('Trip status. ','行程状态。')+summary;
         if (status.getAttribute('aria-label')!==a11y) status.setAttribute('aria-label',a11y);
         if (sheet) {
-            set(sheet.querySelector('h2'),live.state.phase==='walking'?t('Walking route','步行导航'):label);
-            set(sheet.querySelector('p'),live.state.phase==='walking'?summary:placeLabel(live.state)+' · '+slotLabel(live.state));
+            set(sheet.querySelector('h2'),t('Walking route','步行导航'));
+            set(sheet.querySelector('p'),summary);
         }
         if (tone==='walk' && !position && !document.hidden && !(onRoute() && controls?.path.isConnected && same(live,readTrip()))) statusTimer=setTimeout(paintStatus,220);
     }
@@ -2732,8 +3081,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
         const header = document.querySelector('#app > header');
         if (!header) return;
         const label = header.querySelector('small');
-        const offer = !!context && !same(live,context) && context.state.phase!=='completed' &&
-            (!context.state.event || context.state.phase==='walking');
+        const offer = !!context && !same(live,context);
         if (label) label.hidden = offer;
         let btn = header.querySelector('.gmTrip');
         if (!offer) { btn?.remove(); return }
@@ -2772,7 +3120,9 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
             const dest=here.request || clubEvents().find(e=>e.id===view.outing);
             const pts=routePoints(dest);
             const currentRoute=same(walk,here);
+            if (!currentRoute && walk && view.walk<pts.length-1 && !here.request?.arrived) stop();
             if (gatePressed || (!currentRoute && view.walk<pts.length-1 && !here.request?.arrived)) {
+                if (!currentRoute) muted.delete(token(here));
                 begin(here,pts,!!(currentRoute && walk.plan.pause!=null));
             } else if (!currentRoute && (here.request?.arrived || view.walk>=pts.length-1)) {
                 if (view.walk!==pts.length-1) { view.walk=pts.length-1;render();return }
@@ -2788,10 +3138,7 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
                 const done=walk;
                 walk=null;
                 if (done.request) done.request.arrived=true;
-                if (same(live,done)) {
-                    if (done.board) stop();
-                    else sync({...done,state:{...done.state,zh,phase:'arrived'}});
-                }
+                if (same(live,done)) stop();
                 if (same(here,done)) here.state.phase='arrived';
                 if (visible && rewindTo(done,p.i)) return;
                 if (!visible && done.request && (step===23 || (step===13 && current()===done.request))) {
@@ -2815,17 +3162,12 @@ if (!isShell && !document.documentElement.classList.contains('gmIOS') && !params
                 footer.appendChild(b);
             }
         }
-        // Reopening a pending handover can start tracking, but reading a finished
-        // receipt cannot. A second receipt must not replace a route in progress.
+        // Only a live walk can own the island, notification or in-app route strip.
+        // Visiting a booking or a confirmation never publishes a second session.
         const focus=here && contextForLive(here);
-        if (live) {
-            if (walk && same(walk,live)) sync(contextForLive(null));
-            else if (same(live,focus)) sync(focus);
-            else if (live.state.zh!==zh) sync({...live,state:{...live.state,zh}});
-        }
-        if (focus && !same(live,focus) && !isMuted(focus) &&
-            ((route && focus.state.phase==='walking') ||
-             (!live && !walk && !focus.state.event && ['booked','arrived','check','handoff','confirm','waiting'].includes(focus.state.phase)))) start(focus);
+        if (live && !same(live,walk)) stop();
+        if (live) sync(contextForLive(null));
+        if (route && focus && !live && !isMuted(focus)) start(focus);
         publish();
         draw(focus);
     }
